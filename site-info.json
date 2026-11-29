@@ -3270,6 +3270,7 @@
       "type": [
         "AI 视频生成",
         "AI 绘图",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3303,6 +3304,7 @@
       "type": [
         "AI 视频生成",
         "AI 绘图",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3320,6 +3322,7 @@
       ],
       "type": [
         "AI 语音生成",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3329,6 +3332,7 @@
       "star": 3,
       "type": [
         "AI 智能体",
+        "AI 开源工具",
         "开源应用"
       ],
       "tags": [
@@ -3356,6 +3360,7 @@
       "type": [
         "AI 语音生成",
         "AI 视频生成",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3365,6 +3370,7 @@
       "star": 3,
       "type": [
         "AI 编程开发",
+        "AI 开源工具",
         "开源应用"
       ],
       "tags": [
@@ -3383,6 +3389,7 @@
       ],
       "type": [
         "AI 编程开发",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3449,6 +3456,7 @@
       ],
       "type": [
         "AI 聊天对话",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3465,6 +3473,7 @@
       ],
       "type": [
         "AI 聊天对话",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3516,6 +3525,7 @@
       ],
       "type": [
         "AI 语音生成",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3539,6 +3549,7 @@
       "star": 3,
       "type": [
         "AI 编程开发",
+        "AI 开源工具",
         "开源应用"
       ],
       "tags": [
@@ -3562,6 +3573,7 @@
       ],
       "type": [
         "AI 聊天对话",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -3589,6 +3601,7 @@
       ],
       "type": [
         "AI 视频生成",
+        "AI 开源工具",
         "开源应用"
       ]
     },
@@ -7368,9 +7381,7 @@
         "AI 学习资源",
         "AI 翻译工具",
         "AI 写作助手"
-      ],
-      "needVerify": 2,
-      "errmsg": "[error][567]Unknown Status"
+      ]
     },
     "https://synthesys.io/x": {
       "title": "Synthesys X",
@@ -8289,7 +8300,9 @@
       ],
       "type": [
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][502]Bad Gateway"
     },
     "https://www.5118.com/ai/articlegenius": {
       "type": [
@@ -8312,7 +8325,9 @@
       "type": [
         "AI 文档办公",
         "AI 学习资源"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][500]RuntimeError"
     },
     "https://www.6pen.pro": {
       "type": [
@@ -8528,9 +8543,7 @@
       ],
       "type": [
         "AI 图像处理"
-      ],
-      "needVerify": 2,
-      "errmsg": "[error][-1]aborted"
+      ]
     },
     "https://www.anime.gf": {
       "title": "anime.gf",
@@ -10862,7 +10875,9 @@
         "cowork"
       ],
       "star": 3,
-      "sort": 96
+      "sort": 96,
+      "needVerify": 1,
+      "errmsg": "[error][405]Method Not Allowed"
     },
     "https://www.reecho.ai": {
       "title": "REECHO 睿声",
@@ -11279,7 +11294,7 @@
       "type": [
         "AI 视频生成"
       ],
-      "needVerify": 3,
+      "needVerify": 4,
       "errmsg": "[error][402]Payment Required"
     },
     "https://www.tabbit.ai": {
