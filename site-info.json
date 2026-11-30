@@ -2538,6 +2538,20 @@
         "效率助手"
       ]
     },
+    "https://doodletoart.site": {
+      "title": "Doodle to Art",
+      "type": [
+        "AI 绘图"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "intro": "每个登录账号免费将一张草图生成为可下载的原图。",
+      "desc": "每个登录账号可免费成功生成一张原图，下载时没有额外水印。先在浏览器画出构图，再选择画风和比例生成插画。失败保留免费次数，后续成功生图使用预付积分。",
+      "tags": [
+        "草图转插画",
+        "在线画布"
+      ]
+    },
     "https://domoai.app": {
       "title": "DomoAI",
       "intro": "释放创造力，快速高质量创作视觉作品",
