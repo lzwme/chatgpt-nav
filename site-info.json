@@ -8300,9 +8300,7 @@
       ],
       "type": [
         "AI 写作助手"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][502]Bad Gateway"
+      ]
     },
     "https://www.5118.com/ai/articlegenius": {
       "type": [
@@ -8325,9 +8323,7 @@
       "type": [
         "AI 文档办公",
         "AI 学习资源"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][500]RuntimeError"
+      ]
     },
     "https://www.6pen.pro": {
       "type": [
@@ -10876,7 +10872,7 @@
       ],
       "star": 3,
       "sort": 96,
-      "needVerify": 1,
+      "needVerify": 2,
       "errmsg": "[error][405]Method Not Allowed"
     },
     "https://www.reecho.ai": {
@@ -11294,7 +11290,7 @@
       "type": [
         "AI 视频生成"
       ],
-      "needVerify": 4,
+      "needVerify": 5,
       "errmsg": "[error][402]Payment Required"
     },
     "https://www.tabbit.ai": {
@@ -11864,7 +11860,9 @@
       "type": [
         "AI 视频生成",
         "AI 语音生成"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]getaddrinfo ENOTFOUND www.yinziai.com"
     },
     "https://www.youchuan.com": {
       "title": "悠船",
