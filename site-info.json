@@ -184,24 +184,6 @@
     }
   },
   "siteInfo": {
-    "https://martllm.com": {
-      "type": [
-        "AI 综合工具"
-      ],
-      "source": "recommend",
-      "title": "MartLLM",
-      "intro": "开放的 AI 推理市场，一个 API Key 调用 500+ 模型。",
-      "desc": "兼容 OpenAI 与 Anthropic SDK 的 API，一个 Key 调用 Claude、GPT、Gemini、DeepSeek 等 500+ 文本、图像、视频、音乐、语音和 3D 模型。多家卖家竞价，通常低于官方价；按量付费，5 美元起充，无订阅。",
-      "needLogin": 1,
-      "needKey": 1,
-      "needPay": 1,
-      "tags": [
-        "API",
-        "OpenAI兼容",
-        "按量付费",
-        "视频生成"
-      ]
-    },
     "https://302.ai": {
       "title": "302.AI",
       "intro": "全球顶级AI品牌汇集，按需付费，无月费。",
@@ -5022,6 +5004,24 @@
         "agent"
       ]
     },
+    "https://martllm.com": {
+      "type": [
+        "AI 综合工具"
+      ],
+      "source": "recommend",
+      "title": "MartLLM",
+      "intro": "开放的 AI 推理市场，一个 API Key 调用 500+ 模型。",
+      "desc": "兼容 OpenAI 与 Anthropic SDK 的 API，一个 Key 调用 Claude、GPT、Gemini、DeepSeek 等 500+ 文本、图像、视频、音乐、语音和 3D 模型。多家卖家竞价，通常低于官方价；按量付费，5 美元起充，无订阅。",
+      "needLogin": 1,
+      "needKey": 1,
+      "needPay": 1,
+      "tags": [
+        "API",
+        "OpenAI兼容",
+        "按量付费",
+        "视频生成"
+      ]
+    },
     "https://mastergo.com/ai": {
       "type": [
         "AI 绘图",
@@ -7799,11 +7799,10 @@
       "needPay": 1,
       "needVerify": 1,
       "tags": [
-        "轮播图",
         "社交媒体",
-        "Instagram",
-        "TikTok",
-        "AI智能体"
+        "智能体",
+        "内容创作",
+        "创意"
       ]
     },
     "https://typemovie.art": {
@@ -8206,16 +8205,17 @@
     "https://whatwillmybabylooklikeai.com": {
       "title": "What Will My Baby Look Like AI",
       "intro": "上传双方照片，AI 生成宝宝可能长相（娱乐）",
-      "desc": "情侣各上传一张清晰照片，AI 画出 2 张融合双方五官的孩子图片，可选女孩、男孩、双胞胎或随机，年龄从 9 个月到 25 岁。仅供娱乐，不是遗传预测。首组为带水印的免费预览（无需登录），2 张高清图一次性 $2.99。英文网站。",
+      "desc": "情侣各上传一张清晰照片，AI 画出 2 张融合双方五官的孩子图片，可选女孩、男孩、双胞胎或随机，年龄从 9 个月到 25 岁。仅供娱乐，不是遗传预测。首组为带水印的免费预览（无需登录），2 张高清图一次性 $2.99。",
+      "lang": "en",
       "needPay": 1,
       "type": [
         "AI 图像处理"
       ],
       "source": "recommend",
       "tags": [
-        "AI 宝宝生成",
         "图片生成",
-        "娱乐"
+        "娱乐",
+        "创意"
       ]
     },
     "https://whimsical.com": {
@@ -11818,6 +11818,22 @@
       ],
       "type": [
         "AI 综合工具"
+      ]
+    },
+    "https://www.xiao-he-ai.com": {
+      "title": "小贺AI",
+      "intro": "面向中文用户的独立第三方 ChatGPT 镜像／网页对话，主打免梯访问。",
+      "desc": "小贺AI 是面向中文用户的独立第三方 ChatGPT 镜像／网页对话服务，主打免梯访问，需使用本站账号登录。公开商店当前套餐覆盖 GPT 与 Grok，不支持 Codex；站点配置中绘图站目前未开放。支付方式为微信支付和支付宝。套餐价格、次数和有效期以商店当日展示为准，公开价目中可见例如大杯天卡 10 元/1 天、小杯月卡 58 元/31 天等档位。不是 OpenAI 或 Anthropic 官方网站，也不是官方授权代理。",
+      "lang": "zh",
+      "type": [
+        "AI 聊天对话"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needPay": 1,
+      "tags": [
+        "聊天机器人",
+        "ChatGPT"
       ]
     },
     "https://www.xiaoice.com": {
