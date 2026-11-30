@@ -8203,6 +8203,21 @@
         "AI 视频生成"
       ]
     },
+    "https://whatwillmybabylooklikeai.com": {
+      "title": "What Will My Baby Look Like AI",
+      "intro": "上传双方照片，AI 生成宝宝可能长相（娱乐）",
+      "desc": "情侣各上传一张清晰照片，AI 画出 2 张融合双方五官的孩子图片，可选女孩、男孩、双胞胎或随机，年龄从 9 个月到 25 岁。仅供娱乐，不是遗传预测。首组为带水印的免费预览（无需登录），2 张高清图一次性 $2.99。英文网站。",
+      "needPay": 1,
+      "type": [
+        "AI 图像处理"
+      ],
+      "source": "recommend",
+      "tags": [
+        "AI 宝宝生成",
+        "图片生成",
+        "娱乐"
+      ]
+    },
     "https://whimsical.com": {
       "title": "Whimsical",
       "intro": "视觉协作的中心",
