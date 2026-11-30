@@ -690,6 +690,18 @@
         "AI 绘图"
       ]
     },
+    "https://alma.now": {
+      "title": "Alma",
+      "desc": "Alma 是 herdr 的完整图形界面——herdr 是编程 Agent 运行的地方。Claude Code、Codex 和 pi 照常在 herdr 面板里运行；Alma 把每一个都呈现为干净的对话，告诉你谁在等你，并让你在 macOS、Windows、Linux、iPhone 或 Android 上直接回复",
+      "intro": "The best herdr GUI client for Mac, Windows, Linux, iPhone & Android",
+      "type": [
+        "AI 编程开发"
+      ],
+      "tags": [
+        "多智能体中枢"
+      ],
+      "star": 3
+    },
     "https://ampcode.com": {
       "title": "AmpCode",
       "desc": "来自 Sourcegraph 的 AI 编程智能体，支持终端和编辑器使用。前沿编程智能体：你不是在用`一个模型`，而是在用`最适合的模型组合`",
@@ -4641,14 +4653,16 @@
     },
     "https://lingxi.cn": {
       "title": "灵犀",
-      "desc": "灵犀是金山办公（WPS）旗下的AI办公助手：一句话生成可继续编辑的Word文档、Excel分析、PPT演示，交付专业成品。免费下载Windows/macOS客户端。",
+      "desc": "注册送800积分，使用邀请码多得200积分！灵犀是金山办公（WPS）旗下的AI办公助手：一句话生成可继续编辑的Word文档、Excel分析、PPT演示，交付专业成品。免费下载Windows/macOS客户端。",
       "type": [
         "AI 智能体",
         "AI 聊天对话",
         "AI 文档办公"
       ],
       "tags": [
-        "办公"
+        "办公",
+        "免费额度",
+        "FREEAPI"
       ],
       "star": 3
     },
@@ -5886,6 +5900,20 @@
       "tags": [
         "智能体",
         "编程工具",
+        "多智能体中枢"
+      ],
+      "star": 3,
+      "sort": 90
+    },
+    "https://orchbee.com/zh-CN/": {
+      "title": "Orchbee",
+      "desc": "并排运行 Claude Code、Codex、Gemini CLI 等 30 多种 Agent。哪个需要你一眼就能看到，关掉窗口它们也照常运行。免费开源。",
+      "intro": "运行和编排 AI Agent 的现代多路复用终端",
+      "type": [
+        "AI 编程开发",
+        "AI 智能体"
+      ],
+      "tags": [
         "多智能体中枢"
       ],
       "star": 3,
