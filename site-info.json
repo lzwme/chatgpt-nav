@@ -6813,7 +6813,9 @@
       "type": [
         "AI 图像处理",
         "AI 绘图"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]getaddrinfo ENOTFOUND removewatermark.ai"
     },
     "https://replicate.com/lucataco/whisperspeech-small": {
       "title": "Whisper Speech",
@@ -7427,7 +7429,9 @@
         "AI 学习资源",
         "AI 翻译工具",
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][567]Unknown Status"
     },
     "https://synthesys.io/x": {
       "title": "Synthesys X",
@@ -8380,9 +8384,7 @@
       ],
       "type": [
         "AI 写作助手"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][502]Bad Gateway"
+      ]
     },
     "https://www.5118.com/ai/articlegenius": {
       "type": [
@@ -10954,7 +10956,7 @@
       ],
       "star": 3,
       "sort": 96,
-      "needVerify": 3,
+      "needVerify": 4,
       "errmsg": "[error][405]Method Not Allowed"
     },
     "https://www.reecho.ai": {
@@ -11372,8 +11374,9 @@
       "type": [
         "AI 视频生成"
       ],
-      "needVerify": 6,
-      "errmsg": "[error][402]Payment Required"
+      "needVerify": 7,
+      "errmsg": "[error][402]Payment Required",
+      "hide": 1
     },
     "https://www.tabbit.ai": {
       "title": "Tabbit",
