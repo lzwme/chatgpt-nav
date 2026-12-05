@@ -6814,7 +6814,7 @@
         "AI 图像处理",
         "AI 绘图"
       ],
-      "needVerify": 2,
+      "needVerify": 3,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND removewatermark.ai"
     },
     "https://replicate.com/lucataco/whisperspeech-small": {
@@ -10954,7 +10954,7 @@
       ],
       "star": 3,
       "sort": 96,
-      "needVerify": 5,
+      "needVerify": 6,
       "errmsg": "[error][405]Method Not Allowed"
     },
     "https://www.reecho.ai": {
@@ -12287,9 +12287,7 @@
         "FREEAPI",
         "API"
       ],
-      "lang": "zh",
-      "needVerify": 1,
-      "errmsg": "[error][502]Bad Gateway"
+      "lang": "zh"
     },
     "https://youyan.xyz/platform/home/prime": {
       "title": "有言",
