@@ -3,12 +3,12 @@ import { config } from './config';
 import { logger } from './utils';
 import { getTypes } from './getTypes';
 
-export function siteUrlVerify() {
+export function siteUrlVerify(sites = Object.entries(config.siteInfo)) {
   const knownUrlKeyWords = ['apps.apple.com', 'baidu.com', 'qq.com', 'tencent.com', 'aliyun.com', 'github.com', 'google.com'];
   const needVPNKeywords = ['vercel.app', 'openai.com', 'bing.com'];
   const isGitHubCi = (process.env.GITHUB_CI || process.env.SYNC) != null;
 
-  const tasks = Object.entries(config.siteInfo).map(([url, item], idx) => async () => {
+  const tasks = sites.map(([url, item], idx) => async () => {
     if (item.type) item.type = getTypes(item.type);
 
     if (Number(item.hide) === 1) return true;
@@ -32,7 +32,7 @@ export function siteUrlVerify() {
     if (r.code) {
       const codestr = String(r.code);
       // 30x 为正常，忽略 429
-      if (r.redirected || ['30', '429', '403', '200'].some(k => codestr.startsWith(k))) r.code = 0;
+      if (r.redirected || ['30', '429', '403', '405', '200'].some(k => codestr.startsWith(k))) r.code = 0;
 
       // ignore TSL error or timeout
       if (['network socket disconnected before secure TLS connection', 'timeout', 'Timeout'].some(x => r.errmsg.includes(x))) {

@@ -2,15 +2,15 @@ name: bot
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 20 * * *'
+    - cron: '0 16 * * *'
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@main
-      - uses: actions/setup-node@v3
+      - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
       - name: bot-run
         run: |
           npm i --no-package-lock --no-audit --no-fund

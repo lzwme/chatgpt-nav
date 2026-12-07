@@ -289,6 +289,19 @@
         "AI 学习资源"
       ]
     },
+    "https://agentteams.cloud": {
+      "title": "AgentTeams",
+      "desc": "把目标交给AI助手，让Agent团队帮你分工推进，从第一句需求到最终成果，在一个工作台里协作完成。",
+      "type": [
+        "AI 编程开发"
+      ],
+      "tags": [
+        "多智能体中枢",
+        "团队协作"
+      ],
+      "star": 3,
+      "sort": 90
+    },
     "https://agnes-ai.com": {
       "title": "Agnes AI",
       "desc": "Agnes 文本、图像和视频系列模型 API 免费试用中！Sapiens AI 是新加坡本土模型公司，也是 Agnes AI 的母公司，专注于打造先进的多模态模型，驱动下一代创意与交互应用。",
@@ -345,16 +358,14 @@
       "needLogin": 1,
       "desc": "360 智脑 API 开放平台",
       "title": "360智脑",
-      "needVerify": -1,
-      "hide": 1
+      "needVerify": -1
     },
     "https://ai.360.com": {
       "title": "360智脑",
       "desc": "360旗下的AI聊天助手",
       "type": [
         "AI 聊天对话"
-      ],
-      "hide": 1
+      ]
     },
     "https://ai.baidu.com/unit/home": {
       "title": "百度客悦ONE·智能客服",
@@ -577,24 +588,6 @@
       ],
       "title": "百度度加创作工具",
       "desc": "百度旗下产品，打造人人可用的AI创作工具"
-    },
-    "https://aiimagelab.art": {
-      "title": "AI Image Lab",
-      "desc": "免费 AI 图片生成器，提供 8 大分类的精选提示词库，支持 4K 高质量输出。",
-      "lang": "zh",
-      "tags": [
-        "AI绘图",
-        "提示词库",
-        "4K",
-        "免费"
-      ],
-      "type": [
-        "AI 绘图"
-      ],
-      "star": 2,
-      "needVerify": 7,
-      "errmsg": "[error][502]Bad Gateway",
-      "hide": 1
     },
     "https://aikiustudio.com/logo": {
       "title": "AI LogoBrainstorm",
@@ -1401,16 +1394,6 @@
       "title": "Cascadeur",
       "desc": "AI辅助制作3D关键帧动画"
     },
-    "https://catjourney.life": {
-      "type": [
-        "AI 提示词"
-      ],
-      "title": "Catjourney",
-      "desc": "超多实用的 MJ Style Tuner风格库",
-      "needVerify": 7,
-      "errmsg": "[error][200]<!DOCTYPE html><html><head><script>window.onload=function(){window.location.href=\"/lander?oref=https%3A%2F%2Fcatjourney.life\"}</script></head></html>",
-      "hide": 1
-    },
     "https://catpaw.meituan.com": {
       "title": "Meituan CatPaw",
       "desc": "公测阶段免费使用，超额使用后可申请继续增加！Meituan CatPaw是美团推出的一款智能AI编程Agent，以IDE形态集成，提供高效的代码补全、代码生成等功能，帮助开发者提升编码效率，加速项目交付。",
@@ -1988,16 +1971,14 @@
       "needVerify": -1,
       "needVPN": 1,
       "title": "Bing Image Creator",
-      "desc": "基于Dalle的AI绘画工具，Edge的侧边栏可直接使用。中国区不可用",
-      "hide": 1
+      "desc": "基于Dalle的AI绘画工具，Edge的侧边栏可直接使用。中国区不可用"
     },
     "https://cn.bing.com/translator": {
       "type": [
         "AI 翻译工具"
       ],
       "title": "必应翻译",
-      "desc": "内置微软自研的翻译词库，对流行词以及生僻词精准进行翻译",
-      "hide": 1
+      "desc": "内置微软自研的翻译词库，对流行词以及生僻词精准进行翻译"
     },
     "https://coda.io/product/ai-alpha": {
       "title": "Coda AI",
@@ -2843,20 +2824,6 @@
         "https://fangzhou.wanjiedata.com/login"
       ]
     },
-    "https://fangzhou.wanjiedata.com/login": {
-      "title": "万界方舟",
-      "desc": "新用户注册送16元额度！一站式聚合 MaaS 平台,聚合全球顶尖大模型 API。一个接口轻松调用多模态 AI 能力。提供 gpt、claude、gemini等国内外顶级模型的API调用",
-      "type": [
-        "AI 综合工具"
-      ],
-      "tags": [
-        "API",
-        "FREEAPI"
-      ],
-      "star": 3,
-      "sort": 10,
-      "hide": 1
-    },
     "https://fanyi.baidu.com": {
       "type": [
         "AI 翻译工具",
@@ -3266,9 +3233,7 @@
       ],
       "star": 3,
       "sort": -80,
-      "needVerify": 7,
-      "errmsg": "[error][418]HTTP_418",
-      "hide": 1
+      "needVerify": -1
     },
     "https://github.com/Boese0601/MagicDance": {
       "title": "MagicDance",
@@ -3726,8 +3691,7 @@
       ],
       "type": [
         "AI 聊天对话"
-      ],
-      "hide": 1
+      ]
     },
     "https://guanjia.seowhy.com": {
       "title": "搜外内容管家",
@@ -3845,42 +3809,6 @@
       ],
       "title": "Hocoos",
       "desc": "无代码AI智能在线快速创建网站"
-    },
-    "https://home.tiangong.cn": {
-      "title": "天工SkyMusic",
-      "intro": "天工开悟,妙笔生花,一起探索广袤的语言边界",
-      "desc": "天工是昆仑万维基于自研双千亿级大语言模型的人工智能产品，提供六大能力，六大领域数百种功能，包括生成创作、知识问答、规划决策、语言理解、代码能力和逻辑能力。天工具有独特的场景优势，适用于娱乐社交、游戏、广告/营销及海外业务场景等。同时天工拥有技术优势，核心技术攻坚积累，团队经验丰富。详情请访问官方网址。",
-      "lang": "zh",
-      "tags": [
-        "效率助手",
-        "聊天机器人",
-        "趣味",
-        "APP"
-      ],
-      "type": [
-        "AI 聊天对话",
-        "AI 语音生成"
-      ],
-      "urls": [
-        "https://home.tiangong.cn/downloadGuide"
-      ]
-    },
-    "https://home.tiangong.cn/downloadGuide": {
-      "title": "天工SkyMusic",
-      "intro": "AI音乐生成大模型",
-      "desc": "基于昆仑万维「天工3.0」超级大模型打造的AI音乐生成大模型「天工SkyMusic」，支持高质量AI音乐生成、人声合成、歌词段落控制、多种音乐风格和音乐智能表达等功能。目前开放免费邀测，助力用户更好地创作音乐，表达情感。",
-      "lang": "zh",
-      "tags": [
-        "音乐生成",
-        "人声合成",
-        "情感表达",
-        "音乐",
-        "模型"
-      ],
-      "type": [
-        "AI 语音生成"
-      ],
-      "hide": 1
     },
     "https://hp.package-ai.jp": {
       "type": [
@@ -4608,21 +4536,6 @@
         "AI 国外工具"
       ]
     },
-    "https://lib.kalos.art": {
-      "type": [
-        "AI 提示词",
-        "AI 绘图"
-      ],
-      "title": "LIB.KALOS.ART",
-      "desc": "艺术风格流派参考库",
-      "tags": [
-        "艺术",
-        "风格库"
-      ],
-      "needVerify": 7,
-      "errmsg": "[error][530]<none>",
-      "hide": 1
-    },
     "https://ling.jd.com": {
       "title": "京东羚珑",
       "intro": "一站式内容生产与管理服务平台",
@@ -4795,26 +4708,7 @@
       ],
       "type": [
         "AI 图像处理"
-      ],
-      "urls": [
-        "https://logomaster.ai/de"
       ]
-    },
-    "https://logomaster.ai/de": {
-      "title": "Logomaster",
-      "intro": "Erstellen Sie kinderleicht einzigartige und professionelle Logos",
-      "desc": "Logomaster.ai ist Ihre All-in-One-Lösung für professionelles Logo-Design. Erstellen und bearbeiten Sie Logos mühelos, ohne Design-Fähigkeiten zu benötigen. Mit über 100 schönen Vorlagen können Sie in nur 5 Minuten ein einzigartiges und professionelles Logo erstellen. Logomaster.ai bietet auch eine Vielzahl von Funktionen, darunter Anpassungsmöglichkeiten für Schriftarten, Farben und Symbole. Die Nutzung von Logomaster.ai ist kostenlos, es stehen jedoch auch kostenpflichtige Abonnementpläne zur Verfügung, um Zugriff auf erweiterte Funktionen und hochauflösende Dateiformate zu erhalten. Mit Logomaster.ai können Sie Ihr Logo schnell und einfach erstellen, unabhängig von Ihrem Erfahrungsniveau.",
-      "lang": "en",
-      "tags": [
-        "Logo",
-        "Design",
-        "Logomaker",
-        "设计"
-      ],
-      "type": [
-        "AI 图像处理"
-      ],
-      "hide": 1
     },
     "https://longcat.chat": {
       "title": "美团LongCat API开放平台",
@@ -5025,17 +4919,6 @@
       ]
     },
     "https://mastergo.com/ai": {
-      "type": [
-        "AI 绘图",
-        "AI 图像处理"
-      ],
-      "title": "MasterGo AI",
-      "desc": "MasterGo AI使用人工智能辅助设计，开启数字交互新时代。",
-      "urls": [
-        "https://mastergo.com/upcoming-ai/apply"
-      ]
-    },
-    "https://mastergo.com/upcoming-ai/apply": {
       "title": "MasterGo AI",
       "intro": "AI为你提供设计方案",
       "desc": "MasterGo AI 是一款基于人工智能技术的智能助手，具有强大的功能和优势。它可以帮助用户高效处理各种任务，并提供个性化的解决方案。MasterGo AI 定价合理，并提供灵活的定位选项，适用于个人用户和企业用户。",
@@ -5050,8 +4933,7 @@
       "type": [
         "AI 图像处理",
         "AI 综合工具"
-      ],
-      "hide": 1
+      ]
     },
     "https://meeting.iflyrec.com": {
       "title": "讯飞会议",
@@ -5360,20 +5242,6 @@
         "在线编程",
         "agent",
         "工具"
-      ]
-    },
-    "https://moonshotai.github.io/kimi-cli/zh/": {
-      "title": "Kimi Code CLI",
-      "desc": "Moonshot AI 自研的命令行通用智能体工具，支持 macOS 和 Linux 系统，要求使用 uv 包管理器安装。",
-      "type": [
-        "AI 编程开发"
-      ],
-      "tags": [
-        "CLI"
-      ],
-      "star": 3,
-      "urls": [
-        "https://www.kimi.com/coding/docs/kimi-cli.html"
       ]
     },
     "https://moonvy.com/apps/ops/": {
@@ -7638,7 +7506,7 @@
       ],
       "star": 3
     },
-    "https://tongyi.aliyun.com/wanxiang/": {
+    "https://tongyi.aliyun.com/wan/": {
       "title": "通义万相",
       "intro": "刻削生千变，丹青图 “万相”",
       "desc": "通义万相是一个不断进化的 AI 绘画创作模型。它能够刻削生千变，呈现出丰富多样的艺术作品。通义万相具有高度智能化的绘画能力，可以自主创作出优秀的绘画作品。它的优势在于通过深度学习算法不断进化，能够逐步提高绘画的质量和逼真度。通义万相的定价根据使用方式和使用场景而定，详情请登录官方网站了解。该产品定位于艺术创作领域，为艺术家、设计师和爱好者提供强大的创作工具。",
@@ -7654,8 +7522,7 @@
       "type": [
         "AI 绘图",
         "AI 图像处理"
-      ],
-      "hide": 1
+      ]
     },
     "https://toolfolio.io": {
       "title": "Toolfolio",
@@ -8114,24 +7981,6 @@
         "AI 开源工具"
       ]
     },
-    "https://wanxiang.aliyun.com": {
-      "title": "通义万相",
-      "intro": "刻削生千变，丹青图 “万相”",
-      "desc": "通义万相是一个不断进化的 AI 绘画创作模型。它能够刻削生千变，呈现出丰富多样的艺术作品。通义万相具有高度智能化的绘画能力，可以自主创作出优秀的绘画作品。它的优势在于通过深度学习算法不断进化，能够逐步提高绘画的质量和逼真度。通义万相的定价根据使用方式和使用场景而定，详情请登录官方网站了解。该产品定位于艺术创作领域，为艺术家、设计师和爱好者提供强大的创作工具。",
-      "tags": [
-        "AI 绘画",
-        "艺术创作",
-        "设计",
-        "模型"
-      ],
-      "type": [
-        "AI 绘图",
-        "AI 图像处理"
-      ],
-      "urls": [
-        "https://tongyi.aliyun.com/wanxiang/"
-      ]
-    },
     "https://webflow.com": {
       "type": [
         "AI 网站生成"
@@ -8550,6 +8399,18 @@
       "type": [
         "AI 视频生成"
       ]
+    },
+    "https://www.aionui.com": {
+      "title": "AionUi",
+      "desc": "AionUi 自动识别你电脑上的 Claude Code、Codex、Gemini CLI 等 20+ 款 CLI。让它们并行工作、各司其职，甚至组队协作——都在同一个界面里完成",
+      "type": [
+        "AI 编程开发"
+      ],
+      "tags": [
+        "多智能体中枢"
+      ],
+      "star": 3,
+      "sort": 89
     },
     "https://www.aippt.cn": {
       "type": [
@@ -9880,14 +9741,6 @@
         "AI 行业工具"
       ]
     },
-    "https://www.ishencai.com": {
-      "type": [
-        "AI 绘图"
-      ],
-      "title": "PromeAI",
-      "desc": "神采PromeAI拥有强大的人工智能驱动设计助手和广泛可控的AIGC（C-AIGC）模型风格库，使你能够轻松地创造出令人惊叹的图形、视频和动画。",
-      "hide": 1
-    },
     "https://www.islide.cc": {
       "title": "iSlide",
       "intro": "让 PPT 设计简单起来 | PPT 模板下载平台",
@@ -10040,17 +9893,16 @@
         "AI 学习资源"
       ]
     },
-    "https://www.kimi.com/coding/docs/kimi-cli.html": {
-      "title": "Kimi CLI",
-      "desc": "Moonshot AI 自研的命令行通用智能体工具，支持 macOS 和 Linux 系统，要求使用 uv 包管理器安装。",
-      "star": 2,
+    "https://www.kimi.com/code/": {
+      "title": "Kimi Code",
+      "desc": "Kimi Code 现已覆盖桌面端、CLI 与 IDE 插件，轻松兼容各类开发流程，更快更稳响应请求，高效地完成编程任务",
+      "star": 3,
       "type": [
         "AI 编程开发"
       ],
       "tags": [
         "CLI"
-      ],
-      "hide": 1
+      ]
     },
     "https://www.kimi.com/zh-cn/products/kimi-work": {
       "title": "Kimi Work",
@@ -10948,7 +10800,7 @@
     },
     "https://www.quwork.cn": {
       "title": "QuWork",
-      "desc": "填  278996 邀请码可得1000积分。全场景 AI 工作台：AI 创作、日常办公、代码开发、语言处理与能力拓展。能作图做视频，能写文档做表格，能写代码跑测试，也能按需扩展个性化功能",
+      "desc": "填  278996 邀请码可得1000积分。基于 Deepseek Harness 打造的全场景 AI 工作台：AI 创作、日常办公、代码开发、语言处理与能力拓展。能作图做视频，能写文档做表格，能写代码跑测试，也能按需扩展个性化功能",
       "intro": "全场景 AI 工作台，一句话说出口就全接手",
       "type": [
         "AI 智能体"
@@ -10959,10 +10811,7 @@
         "cowork"
       ],
       "star": 3,
-      "sort": 96,
-      "needVerify": 7,
-      "errmsg": "[error][405]Method Not Allowed",
-      "hide": 1
+      "sort": 99
     },
     "https://www.reecho.ai": {
       "title": "REECHO 睿声",
@@ -11310,21 +11159,6 @@
         "AI 行业工具"
       ]
     },
-    "https://www.studywithgpt.com/zh-cn": {
-      "title": "Study with GPT",
-      "intro": "提出你的学习目标，AI将为你提供个性化的学习内容及学习步骤。",
-      "desc": "GPT时代，你还在到处找教程资源学习？无论是学习Java、php、golang、python、前端、后端、运维、微服务等等任意方向的技术栈，AI全栈导师为你量身打造教程，有问题也不用跪求大神，AI全栈导师24小时为你解答。",
-      "star": 2,
-      "type": [
-        "AI 搜索引擎"
-      ],
-      "tags": [
-        "AI 教程"
-      ],
-      "needVerify": 7,
-      "errmsg": "[error][521]<none>",
-      "hide": 1
-    },
     "https://www.sudowrite.com": {
       "title": "Sudowrite",
       "intro": "您一直期待的非评判性、永不枯竭创意的AI写作伙伴",
@@ -11492,9 +11326,9 @@
       "star": 3,
       "sort": -84,
       "needVerify": -1,
-      "desc": "天工Skywork是一款具备超强DeepResearch能力的全新AI Office智能体，通过3个专家agent和1个通用agent，让AI深度研究，一键生成AI文档、AI PPT、AI表格，高效应对各类办公、学习场景；也支持网页html、图像、视频、有声书、绘本等多种形式的创意内容创作，激发无限灵感。天工Skywork融合先进的多模态理解与深度检索分析技术，一问即得科研级、专业级、咨询级的高质量结果，帮助你摆脱繁琐事务，显著提升效率。无论你是职场白领、科研人员、大学生、研究生，还是自媒体KOL，天工Skywork都将是你值得信赖的智能伙伴，助你专注思考、释放创造力。",
+      "desc": "天工是一款具备超强DeepResearch能力的超级智能体，通过丰富多样的专业skill，让AI深度研究，一键生成AI文档、AI PPT、AI表格，高效应对各类办公、学习场景；也支持网页html、图像、视频、有声书、绘本等多种形式的创意内容创作，激发无限灵感。",
       "intro": "调用海量工具完成各种任务",
-      "title": "天工Agent版"
+      "title": "天工超级智能体"
     },
     "https://www.tokenrouter.com": {
       "title": "TokenRouter",
