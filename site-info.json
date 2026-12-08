@@ -1008,9 +1008,7 @@
         "AI 视频生成"
       ],
       "title": "Audo Studio",
-      "desc": "听起来很棒！AI一键清除音频背景杂音",
-      "needVerify": 1,
-      "errmsg": "[error][502]Bad Gateway"
+      "desc": "听起来很棒！AI一键清除音频背景杂音"
     },
     "https://autoclaw.zhipuai.cn": {
       "title": "AutoClaw",
@@ -5566,7 +5564,7 @@
         "产品设计",
         "文本转3D"
       ],
-      "needVerify": 1,
+      "needVerify": 2,
       "errmsg": "[error][503]Service Unavailable"
     },
     "https://ollama.ai": {
@@ -6686,7 +6684,7 @@
         "AI 图像处理",
         "AI 绘图"
       ],
-      "needVerify": 5,
+      "needVerify": 6,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND removewatermark.ai"
     },
     "https://replicate.com/lucataco/whisperspeech-small": {
@@ -7301,9 +7299,7 @@
         "AI 学习资源",
         "AI 翻译工具",
         "AI 写作助手"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][567]Unknown Status"
+      ]
     },
     "https://synthesys.io/x": {
       "title": "Synthesys X",
