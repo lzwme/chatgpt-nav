@@ -1712,7 +1712,9 @@
       "tags": [
         "大厂合集",
         "API"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][504]Gateway Time-out"
     },
     "https://chathub.gg": {
       "title": "ChatHub",
@@ -4053,7 +4055,9 @@
         "AI 图像处理"
       ],
       "title": "AI改图神器",
-      "desc": "AI万能图片编辑器，在线修改图片颜色尺寸；智能抠图去水印；AI/EPS/PSD/SVG全格式支持的在线图片编辑器。"
+      "desc": "AI万能图片编辑器，在线修改图片颜色尺寸；智能抠图去水印；AI/EPS/PSD/SVG全格式支持的在线图片编辑器。",
+      "needVerify": 1,
+      "errmsg": "[error][-1]getaddrinfo ENOTFOUND img.logosc.cn"
     },
     "https://imglarger.com": {
       "title": "Imglarger",
@@ -5563,9 +5567,7 @@
         "CAD",
         "产品设计",
         "文本转3D"
-      ],
-      "needVerify": 2,
-      "errmsg": "[error][503]Service Unavailable"
+      ]
     },
     "https://ollama.ai": {
       "title": "Ollama",
@@ -6684,8 +6686,9 @@
         "AI 图像处理",
         "AI 绘图"
       ],
-      "needVerify": 6,
-      "errmsg": "[error][-1]getaddrinfo ENOTFOUND removewatermark.ai"
+      "needVerify": 7,
+      "errmsg": "[error][-1]getaddrinfo ENOTFOUND removewatermark.ai",
+      "hide": 1
     },
     "https://replicate.com/lucataco/whisperspeech-small": {
       "title": "Whisper Speech",
@@ -7299,7 +7302,9 @@
         "AI 学习资源",
         "AI 翻译工具",
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][567]Unknown Status"
     },
     "https://synthesys.io/x": {
       "title": "Synthesys X",
@@ -8233,7 +8238,9 @@
       ],
       "type": [
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][502]Bad Gateway"
     },
     "https://www.5118.com/ai/articlegenius": {
       "type": [
