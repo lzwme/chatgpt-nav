@@ -6,14 +6,14 @@
         "聊天对话",
         "chat"
       ],
-      "sort": -50
+      "sort": 50
     },
     "AI 智能体": {
       "keywords": [
         "agent",
         "research"
       ],
-      "sort": -100
+      "sort": 110
     },
     "AI 绘图": {
       "keywords": [
@@ -23,7 +23,7 @@
         "图片模型",
         "绘图"
       ],
-      "sort": -90
+      "sort": 90
     },
     "AI 图像处理": {
       "keywords": [
@@ -98,13 +98,13 @@
         "pdf",
         "办公"
       ],
-      "sort": -40
+      "sort": 40
     },
     "AI 学习资源": {
       "keywords": [
         "doc"
       ],
-      "sort": -45
+      "sort": 45
     },
     "AI 思维导图": {
       "keywords": [
@@ -123,7 +123,7 @@
         "代码助手",
         "代码生成"
       ],
-      "sort": -10
+      "sort": 100
     },
     "AI 网站生成": {
       "keywords": [
@@ -153,7 +153,7 @@
       "sort": 0
     },
     "国产大模型": {
-      "sort": 100,
+      "sort": 90,
       "keywords": [
         "国产"
       ]
@@ -982,10 +982,11 @@
       ],
       "tags": [
         "编程助手",
-        "CLI"
+        "CLI",
+        "免费额度"
       ],
       "star": 3,
-      "sort": -10
+      "sort": 10
     },
     "https://audionotes.ai": {
       "title": "AudioNotes.ai",
@@ -1028,7 +1029,7 @@
       "title": "AutoGLM",
       "desc": "不止是聊天，让每一次调研都深度且高效！一句话生成多种多模态内容，达到行业SOTA性能，支持AI PPT生成、视频生成、播客创作、网页搭建、数字人等场景。无论是分析师写报告、内容创作者做自媒体，还是学生与研究者高效学习，AutoGLM都是你的全能助手。",
       "star": 3,
-      "sort": -90,
+      "sort": 90,
       "type": [
         "AI 智能体"
       ],
@@ -1301,7 +1302,7 @@
         "国产大模型"
       ],
       "star": 3,
-      "sort": -80,
+      "sort": 80,
       "title": "360智脑",
       "desc": "360旗下的AI聊天助手",
       "tags": [
@@ -1595,7 +1596,7 @@
       "title": "Qwen Chat",
       "desc": "Qwen Chat offers comprehensive functionality spanning chatbot, image and video understanding, image generation, document processing, web search integration, tool utilization, and artifacts.",
       "star": 3,
-      "sort": -90,
+      "sort": 90,
       "needVerify": -1,
       "tags": [
         "HOT",
@@ -1705,7 +1706,7 @@
         "AI 视频生成"
       ],
       "star": 3,
-      "sort": -86,
+      "sort": 86,
       "needLogin": 1,
       "desc": "全能 AI 助手，支持精通对话、写作与编程。为你答疑解惑，激发创意，更能理解图片与文档，提升学习与工作效率。",
       "title": "智谱清言",
@@ -1935,7 +1936,7 @@
         "国产大模型"
       ],
       "star": 3,
-      "sort": -100,
+      "sort": 100,
       "needLogin": 1,
       "desc": "注册认证送16元全平台通用代金券。可使用GLM、Deepseek、Minmax等最新开源顶级模型",
       "title": "硅基流动",
@@ -2027,6 +2028,22 @@
       ],
       "needVerify": -1
     },
+    "https://code.phanthy.com": {
+      "title": "PhanthyWork",
+      "desc": "免费套餐每月发放 3,000 积分，验证学校邮箱可再申领 10,000 积分奖励！提供PhanthyWork、Phanthy Code、pcl Harness启动器三种产品模式。让全球前沿AI走进你的终端和桌面。从编程、调研到写作，用 Phanthy 推进每一项工作。",
+      "intro": "让全球前沿AI开始替你工作",
+      "type": [
+        "AI 智能体",
+        "AI 文档办公",
+        "AI 编程开发"
+      ],
+      "tags": [
+        "免费额度",
+        "智能体"
+      ],
+      "star": 3,
+      "sort": 95
+    },
     "https://codearts.huaweicloud.com": {
       "title": "CodeArts Editor",
       "desc": "华为云码道CodeArts代码智能体是华为云打造的智能编码产品，深度融合开发工具链，支持代码自主开发与研发办公，实现全流程研发提效，立即免费体验。",
@@ -2041,7 +2058,7 @@
         "编程助手"
       ],
       "star": 3,
-      "sort": -100
+      "sort": 100
     },
     "https://codefuse.ai": {
       "title": "codeFuse蚂蚁百灵研发助手",
@@ -2405,7 +2422,7 @@
         "API开放平台"
       ],
       "star": 3,
-      "sort": -90
+      "sort": 90
     },
     "https://dewatermark.ai": {
       "title": "DeWatermark",
@@ -2451,7 +2468,7 @@
         "API开放平台"
       ],
       "star": 3,
-      "sort": -90
+      "sort": 90
     },
     "https://docs.anthropic.com/zh-CN/docs/claude-code/overview": {
       "title": "Claude Code",
@@ -2811,7 +2828,7 @@
       "title": "万界方舟",
       "desc": "新用户注册送16元额度！一站式聚合 MaaS 平台,聚合全球顶尖大模型 API。一个接口轻松调用多模态 AI 能力。提供 gpt、claude、gemini等国内外顶级模型的API调用",
       "star": 3,
-      "sort": -10,
+      "sort": 10,
       "needVerify": -1,
       "type": [
         "AI 综合工具"
@@ -3137,7 +3154,7 @@
       "desc": "认识 Gemini：Google 旗下的 AI 助理。在写作、规划和开展头脑风暴等方面获得帮助。体验生成式 AI 的强大功能。在这里可以在线体验谷歌最先进的 Gemini3、Nano Banana 等顶级模型。",
       "lang": "en",
       "star": 3,
-      "sort": -88,
+      "sort": 88,
       "needVPN": 1,
       "tags": [
         "HOT",
@@ -3232,7 +3249,7 @@
         "CLI"
       ],
       "star": 3,
-      "sort": -80,
+      "sort": 80,
       "needVerify": -1
     },
     "https://github.com/Boese0601/MagicDance": {
@@ -3779,7 +3796,7 @@
       ],
       "title": "Hermes Agent中文文档",
       "star": 3,
-      "sort": -80,
+      "sort": 80,
       "needVerify": -1,
       "desc": "基于 Hermes Agent 英文文档网站同步翻译的在线中文文档网站"
     },
@@ -3905,7 +3922,7 @@
         "AI 绘图"
       ],
       "star": 3,
-      "sort": -84,
+      "sort": 84,
       "needLogin": 1,
       "desc": "腾讯混元助手Chat",
       "title": "腾讯混元大模型",
@@ -4014,7 +4031,7 @@
         "国产大模型"
       ],
       "star": 3,
-      "sort": -84,
+      "sort": 84,
       "needLogin": 1,
       "desc": "腾讯混元生图",
       "title": "混元生图"
@@ -4427,7 +4444,7 @@
         "国产大模型"
       ],
       "star": 3,
-      "sort": -87,
+      "sort": 87,
       "needLogin": 1,
       "desc": "Kimi智能助手能够支持约20万汉字的上下文输入，具备显著的中文优势，能够为用户提供回答问题、速读文件、整理资料、激发灵感、辅助创作等服务",
       "title": "Kimi.ai",
@@ -4594,7 +4611,7 @@
       "title": "LMArena",
       "desc": "LMArena 权威的大模型试炼场，几乎所有顶级模型发布前都会在这里匿名密码测试。在这里你可以免费的方式在线体验当前所有类型的顶级模型。",
       "star": 3,
-      "sort": -80,
+      "sort": 80,
       "needVerify": -1,
       "needVPN": 1,
       "tags": [
@@ -4833,7 +4850,7 @@
         "学习"
       ],
       "star": 3,
-      "sort": -90,
+      "sort": 90,
       "icon": "https://lzw.me/docs/agents-radar/logo.svg"
     },
     "https://lzw.me/docs/opencodedocs/": {
@@ -5115,7 +5132,7 @@
     },
     "https://mirasim.ai/zh": {
       "title": "Mirasim",
-      "desc": "Mirasim 是多人一起指挥编程智能体的协作空间，百倍吞吐：朋友、同事和 Mira Bot 在同一个空间里，一起调度 Claude Code、Codex 等智能体，更快更省，上下文零损耗。",
+      "desc": "新人送 $15 额度可用全球顶级模型！Mirasim 是多人一起指挥编程智能体的协作空间，百倍吞吐：朋友、同事和 Mira Bot 在同一个空间里，一起调度 Claude Code、Codex 等智能体，更快更省，上下文零损耗。",
       "type": [
         "AI 编程开发",
         "AI 智能体"
@@ -5414,7 +5431,7 @@
       "desc": "Google 推出的通用在线 AI 智能体，可以执行各种复杂任务。",
       "star": 3,
       "needVPN": 1,
-      "sort": -90,
+      "sort": 90,
       "type": [
         "AI 智能体"
       ],
@@ -5673,7 +5690,7 @@
       "lang": "en",
       "needVPN": 1,
       "star": 3,
-      "sort": -88,
+      "sort": 88,
       "tags": [
         "基准测试",
         "软件工程",
@@ -5968,6 +5985,34 @@
       "title": "讯飞智作",
       "desc": "讯飞智作是一站式配音平台，可以提供AI文字转语音、语音合成、智能配音、AI虚拟主播等工具。"
     },
+    "https://phai.phanthy.com": {
+      "title": "Phai · 开放权重的基础模型",
+      "desc": "Phai 是第四范式的开源基础模型系列。Phai-A1 是 35B MoE 代码与 Agent 模型，支持百万 Token 上下文；Phai-M1 生成带同期声的视频，可直接替换 LTX-2.5 工作流里的模型。两款都已开放权重，可在 Hugging Face 和 ModelScope 下载。",
+      "type": [
+        "国产大模型"
+      ],
+      "tags": [
+        "大模型",
+        "国产大模型"
+      ],
+      "star": 3,
+      "sort": 50
+    },
+    "https://phanthy.com/workspace": {
+      "title": "Phanthy 万神殿",
+      "desc": "问个问题，或交给Phanthy一件事：从想法到作品的 AI 工作台。和 Phanthy 一起研究问题、整理资料、完成报告与图表。在对话中探索，在画布中修改，让同一个主题持续更新",
+      "intro": "从想法到作品的 AI 工作台",
+      "type": [
+        "AI 聊天对话",
+        "AI 智能体"
+      ],
+      "tags": [
+        "对话",
+        "智能体"
+      ],
+      "star": 3,
+      "sort": 90
+    },
     "https://photo.baidu.com/photasy/home": {
       "title": "超能画布",
       "intro": "专注人像摄影的AI创意生成工具，助力个人图像创意",
@@ -6210,7 +6255,7 @@
         "API开放平台"
       ],
       "star": 3,
-      "sort": -10
+      "sort": 10
     },
     "https://platform.xiaomimimo.com": {
       "title": "Xiaomi Mimo开放平台",
@@ -6497,7 +6542,7 @@
         "IDE"
       ],
       "star": 3,
-      "sort": -99
+      "sort": 99
     },
     "https://qoder.com": {
       "title": "Qoder国际版",
@@ -7489,7 +7534,7 @@
         "智能体"
       ],
       "star": 3,
-      "sort": -96,
+      "sort": 96,
       "needVerify": 7,
       "errmsg": "[error][400]Bad Request",
       "hide": 1
@@ -8665,7 +8710,7 @@
       "title": "智普AI大模型开放平台",
       "desc": "智谱华章推出的大模型开放平台，提供GLM系列模型API服务。推出GLM Coding Plan专属订阅套餐，支持Claude Code等20+主流编程工具，专注代码生成、调试、文档补全及智能体开发场景。",
       "star": 3,
-      "sort": -80,
+      "sort": 80,
       "type": [
         "AI 综合工具"
       ],
@@ -8952,7 +8997,7 @@
       "intro": "扣子，你的 AI 办公助手",
       "desc": "扣子是强大的AI办公助手，基于Agent技术，集成了AI写作、AI PPT生成、AI表格处理、AI设计、AI播客、AI生图与AI视频等全功能。扣子助力财经分析、市场营销等多场景办公任务自动化，全面提升工作效率。",
       "star": 3,
-      "sort": -90
+      "sort": 90
     },
     "https://www.coze.com": {
       "title": "Coze国际版",
@@ -9081,7 +9126,7 @@
       "desc": "DeepSeek-V2是一款基于2千亿参数量的MoE（Mixture of Experts）模型的AI技术产品，它在对话官网和API上全面上线，提供领先性能和超低价格。该产品在中文综合能力（AlignBench）和英文综合能力（MT-Bench）的评测中表现出色，与GPT-4-Turbo等闭源模型处于同一梯队。DeepSeek-V2支持128K上下文的开源模型，而对话官网/API支持32K上下文。产品的主要优点包括即刻接入、能力卓越、价格低廉，并且兼容OpenAI API接口，提供丝滑的体验。",
       "lang": "zh",
       "star": 3,
-      "sort": -89,
+      "sort": 89,
       "tags": [
         "AI技术",
         "MoE模型",
@@ -9104,7 +9149,7 @@
         "AI 智能体"
       ],
       "star": 3,
-      "sort": -102
+      "sort": 102
     },
     "https://www.designhill.com/tools/logo-maker": {
       "title": "Designhill Logo Maker",
@@ -9164,7 +9209,7 @@
       "desc": "基于字节跳动研发的云雀大语言模型的Chat应用",
       "title": "豆包Chat",
       "star": 3,
-      "sort": -88,
+      "sort": 88,
       "needVerify": -1
     },
     "https://www.dreamup.com": {
@@ -10221,7 +10266,7 @@
         "AI 综合工具"
       ],
       "star": 3,
-      "desc": "提供每日 2000 次免费大模型 API 调用额度！魔塔社区，中国最大的AI大模型开源社区。",
+      "desc": "每日登录即送 250 魔粒！魔搭社区，中国最大的AI大模型开源社区。",
       "title": "魔搭社区",
       "tags": [
         "云服务",
@@ -10723,7 +10768,7 @@
         "国产大模型"
       ],
       "star": 3,
-      "sort": -98,
+      "sort": 98,
       "needLogin": 1,
       "desc": "邀请注册多送1000万Token！提供Claude4.1 opus、Grok 4 Fast、Gemini、Kimi、Deepseek 等超全的当前国内外流行大模型 API 调用服务。",
       "title": "七牛云",
@@ -11229,7 +11274,7 @@
         "智能体"
       ],
       "star": 3,
-      "sort": -90,
+      "sort": 90,
       "needVPN": true
     },
     "https://www.tabnine.com": {
@@ -11302,6 +11347,22 @@
       ],
       "star": 3
     },
+    "https://www.teleai.com.cn": {
+      "title": "天翼AI开放平台",
+      "desc": "限时提供Xing4.1-Preview 10 亿 Tokens 免费资源包券！中国电信旗下开展人工智能业务的科技型、能力型、平台型专业公司,致力于成为通用人工智能服务提供商。",
+      "type": [
+        "国产大模型",
+        "AI 综合工具"
+      ],
+      "tags": [
+        "FREEAPI",
+        "API开放平台",
+        "API",
+        "免费额度"
+      ],
+      "star": 3,
+      "sort": 95
+    },
     "https://www.texttovoice.online": {
       "title": "Texttovoice.online",
       "intro": "免费在线文本转语音",
@@ -11325,7 +11386,7 @@
         "智能体"
       ],
       "star": 3,
-      "sort": -84,
+      "sort": 84,
       "needVerify": -1,
       "desc": "天工是一款具备超强DeepResearch能力的超级智能体，通过丰富多样的专业skill，让AI深度研究，一键生成AI文档、AI PPT、AI表格，高效应对各类办公、学习场景；也支持网页html、图像、视频、有声书、绘本等多种形式的创意内容创作，激发无限灵感。",
       "intro": "调用海量工具完成各种任务",
@@ -11343,7 +11404,7 @@
         "API"
       ],
       "star": 3,
-      "sort": -50
+      "sort": 50
     },
     "https://www.tongyi.com": {
       "type": [
@@ -11362,7 +11423,7 @@
       "desc": "阿里达摩院提供的一个不断进化的AI大模型",
       "icon": "https://img.alicdn.com/imgextra/i4/O1CN01FOwagl1XBpyVA2QVy_!!6000000002886-2-tps-512-512.png",
       "star": 3,
-      "sort": -88
+      "sort": 88
     },
     "https://www.tracejourney.com": {
       "type": [
@@ -11489,7 +11550,7 @@
       "icon": "https://portal.volccdn.com/obj/volcfe/misc/favicon.png",
       "title": "火山方舟-极速体验模型",
       "star": 3,
-      "sort": -86,
+      "sort": 86,
       "desc": "字节火山方舟平台。全速体验DeepSeek！"
     },
     "https://www.volcengine.com/product/doubao": {
@@ -11623,7 +11684,7 @@
         "编程助手"
       ],
       "star": 3,
-      "sort": -89
+      "sort": 89
     },
     "https://www.wujieai.com": {
       "type": [
@@ -11905,7 +11966,7 @@
       "lang": "en",
       "needVPN": 1,
       "star": 3,
-      "sort": -88,
+      "sort": 88,
       "tags": [
         "API",
         "推理",
@@ -11960,7 +12021,7 @@
         "智能体"
       ],
       "star": 3,
-      "sort": -100
+      "sort": 100
     },
     "https://xiaoyi.huawei.com/chat/": {
       "title": "小艺",
@@ -11992,7 +12053,7 @@
         "国产大模型"
       ],
       "star": 3,
-      "sort": -86,
+      "sort": 86,
       "needLogin": 1,
       "desc": "讯飞星火大模型",
       "title": "讯飞星火",
@@ -12066,7 +12127,7 @@
       "title": "百小应",
       "desc": "在线体验国产医药大模型。查指南、找文献、搜药品，每一条医学医疗建议都有据可依！",
       "star": 3,
-      "sort": -80,
+      "sort": 80,
       "type": [
         "AI 聊天对话",
         "AI 行业工具"
@@ -12086,7 +12147,7 @@
         "国产大模型"
       ],
       "star": 3,
-      "sort": -87,
+      "sort": 87,
       "needLogin": 1,
       "desc": "百度全新知识增强大语言模型！使用百度账号登录即可",
       "title": "文心一言",
@@ -12147,7 +12208,7 @@
         "AI 智能体"
       ],
       "star": 3,
-      "sort": -88
+      "sort": 88
     },
     "https://yuanqi.tencent.com": {
       "title": "腾讯元器",
@@ -12224,7 +12285,7 @@
         "智能体"
       ],
       "star": 3,
-      "sort": -90
+      "sort": 90
     },
     "https://zeemo.ai/cn": {
       "type": [

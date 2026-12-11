@@ -31,7 +31,7 @@ export function siteUrlVerify(sites = Object.entries(config.siteInfo)) {
 
     if (r.code) {
       const codestr = String(r.code);
-      // 30x 为正常，忽略 429
+      // 30x 为正常，忽略 429; 站点存在重定向但不支持 head 请求时可能会返回 403/405 状态
       if (r.redirected || ['30', '429', '403', '405', '200'].some(k => codestr.startsWith(k))) r.code = 0;
 
       // ignore TSL error or timeout
