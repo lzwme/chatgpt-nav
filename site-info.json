@@ -5103,6 +5103,23 @@
         "AI 综合工具"
       ]
     },
+    "https://mimikflow.com": {
+      "title": "MimikFlow",
+      "intro": "AI 销售开发代表（AI SDR），找到有购买信号的潜在客户并预约会议",
+      "desc": "面向 B2B 销售的 AI SDR：寻找有购买信号的潜在客户（融资、招聘、新职位）、与你或竞争对手帖子互动的人以及主页访客，通过 LinkedIn、邮件和 WhatsApp 跟进，并找出电话号码生成待拨打名单（由用户自己拨打）；AI setter 负责回复、处理异议并预约会议。支持 ChatGPT、Claude 等 AI 助手通过 MCP 连接。需登录；付费订阅 97 欧元/月起，可免费试用 14 天（无需绑卡）。",
+      "type": [
+        "AI 行业工具",
+        "AI 国外工具"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needPay": 1,
+      "tags": [
+        "销售",
+        "智能体",
+        "营销"
+      ]
+    },
     "https://mimo.xiaomi.com/zh/mimocode": {
       "title": "MiMo Code",
       "desc": "小米推出的面向开发者的新一代 AI 编程助手，支持无限上下文，帮助你更高效地理解、构建与协作。",
