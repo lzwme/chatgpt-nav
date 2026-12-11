@@ -2166,7 +2166,9 @@
         "AI 提示词",
         "AI 国外工具",
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][202]<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fai-prompt-library&y=ipr:57.151.138.3:1796975646.227\"></meta></head></html>"
     },
     "https://copaw.agentscope.io": {
       "title": "CoPaw",
@@ -4054,7 +4056,7 @@
       ],
       "title": "AI改图神器",
       "desc": "AI万能图片编辑器，在线修改图片颜色尺寸；智能抠图去水印；AI/EPS/PSD/SVG全格式支持的在线图片编辑器。",
-      "needVerify": 2,
+      "needVerify": 3,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND img.logosc.cn"
     },
     "https://imglarger.com": {
@@ -7118,9 +7120,7 @@
       "star": 3,
       "needLogin": 1,
       "desc": "由CSDN和外部合作伙伴联合研发的生成式AI产品",
-      "title": "C知道",
-      "needVerify": 1,
-      "errmsg": "[error][-1]read ECONNRESET"
+      "title": "C知道"
     },
     "https://sora2watermarkremover.net": {
       "title": "Sora2 Watermark Remover",
@@ -7303,7 +7303,7 @@
         "AI 翻译工具",
         "AI 写作助手"
       ],
-      "needVerify": 2,
+      "needVerify": 3,
       "errmsg": "[error][567]Unknown Status"
     },
     "https://synthesys.io/x": {
@@ -8238,9 +8238,7 @@
       ],
       "type": [
         "AI 写作助手"
-      ],
-      "needVerify": 2,
-      "errmsg": "[error][502]Bad Gateway"
+      ]
     },
     "https://www.5118.com/ai/articlegenius": {
       "type": [
@@ -10340,9 +10338,7 @@
         "AI 图像处理"
       ],
       "title": "图宇宙",
-      "desc": "图宇宙是计算美学是高品质的智能设计平台，致力于让每个人都能享受好设计。",
-      "needVerify": 1,
-      "errmsg": "[error][503]Service Temporarily Unavailable"
+      "desc": "图宇宙是计算美学是高品质的智能设计平台，致力于让每个人都能享受好设计。"
     },
     "https://www.notion.so": {
       "type": [
