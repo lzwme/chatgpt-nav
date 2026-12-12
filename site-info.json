@@ -4509,6 +4509,21 @@
         "AI 视频生成"
       ]
     },
+    "https://kunavo.com/zh/tools/openai-to-anthropic-converter": {
+      "type": [
+        "AI 编程开发"
+      ],
+      "source": "recommend",
+      "title": "Kunavo API 请求转换器",
+      "intro": "将 OpenAI Chat Completions 请求转换为 Anthropic Messages 格式。",
+      "desc": "在浏览器中输入示例 JSON 或已脱敏的 curl 命令，查看转换后的 JSON、curl 和逐项字段变更说明。转换工具免费，无需注册或提供密钥。",
+      "tags": [
+        "API",
+        "OpenAI",
+        "Anthropic",
+        "JSON"
+      ]
+    },
     "https://languagetool.org": {
       "type": [
         "AI 写作助手"
