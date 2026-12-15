@@ -3774,6 +3774,24 @@
         "AI 绘图"
       ]
     },
+    "https://hangamasterpiece.com/your-room": {
+      "title": "Hang a Masterpiece",
+      "intro": "发一张房间照片：AI 挑选画作、尺寸和画框，装裱好送到即可挂上墙",
+      "desc": "上传一张墙面照片，AI 助手 Alba 会识别家具和配色、测量墙面空余空间，推荐公有领域名画以及尺寸、画框和按比例绘制的组合挂画布局，并在你自己的墙上透视预览；没有照片也能用，回答几个问题或向 Alba 描述需求即可。画库收录约 13.5 万幅公有领域画作（从梵高、莫奈、葛饰北斋到卡斯帕·大卫·弗里德里希），复制自各博物馆开放获取的图像。AI 助手免费使用；作品按需印制在艺术纸上装裱成画，或印在绷框画布上，装裱画 89 欧元 / 129 美元起。网站为英文和法文，配送至美国、加拿大、英国、法国、比利时、瑞士、德国、荷兰、西班牙、意大利、爱尔兰和澳大利亚，不含中国。",
+      "type": [
+        "AI 行业工具",
+        "AI 国外工具"
+      ],
+      "source": "recommend",
+      "needVerify": 1,
+      "tags": [
+        "室内设计",
+        "家居装饰",
+        "挂画",
+        "组合挂画",
+        "公有领域"
+      ]
+    },
     "https://herdr.dev": {
       "title": "Herdr",
       "desc": "Herdr is a native app for running coding agents. Your agent can change any part of it, from the sidebar to whole new panels. Close it and your agents keep working.",
