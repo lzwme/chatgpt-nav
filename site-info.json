@@ -184,6 +184,25 @@
     }
   },
   "siteInfo": {
+    "https://seedtopic.com/home": {
+      "type": [
+        "AI 行业工具",
+        "AI 电商工具"
+      ],
+      "source": "recommend",
+      "title": "SeedTopic",
+      "intro": "自助式 Reddit 营销与 AI 品牌诊断平台，支持免费实时品牌诊断、版规预检、定时发帖与 OpenAPI 3.1 REST API。",
+      "desc": "面向独立开发者、SaaS 与出海品牌团队的自助 Reddit 社区运营平台：提供免费实时品牌 Reddit 口碑诊断、发帖前版规与风险预检、48小时/7天/14天/30天四档留存质保（删帖自动全退）、立即与定时发帖、登出态公开可见性核验、主帖每日曝光截图及 Customer REST API（/api/client/v1，7语公开文档），按次积分付费无订阅费。",
+      "needLogin": 1,
+      "needKey": 1,
+      "needPay": 1,
+      "tags": [
+        "Reddit营销",
+        "品牌诊断",
+        "版规预检",
+        "REST API"
+      ]
+    },
     "https://302.ai": {
       "title": "302.AI",
       "intro": "全球顶级AI品牌汇集，按需付费，无月费。",
