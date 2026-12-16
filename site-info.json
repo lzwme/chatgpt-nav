@@ -1506,7 +1506,9 @@
         "PPT"
       ],
       "title": "ChatPPT",
-      "desc": "必优科技推出的中文AI生成PPT的办公产品"
+      "desc": "必优科技推出的中文AI生成PPT的办公产品",
+      "needVerify": 1,
+      "errmsg": "[error][-1]connect ECONNREFUSED 36.134.171.175:443"
     },
     "https://chat-simplifier.imzbb.cc": {
       "repo": "zhengbangbo/chat-simplifier",
@@ -5457,7 +5459,7 @@
         "团队协作",
         "桌面客户端"
       ],
-      "needVerify": 4,
+      "needVerify": 5,
       "errmsg": "[error][404]Not Found"
     },
     "https://novamss.com": {
@@ -7348,9 +7350,7 @@
         "AI 学习资源",
         "AI 翻译工具",
         "AI 写作助手"
-      ],
-      "needVerify": 2,
-      "errmsg": "[error][567]Unknown Status"
+      ]
     },
     "https://synthesys.io/x": {
       "title": "Synthesys X",
