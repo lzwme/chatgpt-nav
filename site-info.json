@@ -11119,6 +11119,24 @@
         "AI 写作助手"
       ]
     },
+    "https://www.spokesx.com": {
+      "title": "SpokesX",
+      "intro": "AI 发言人口播视频制作与多品牌短视频营销工作台",
+      "desc": "面向独立创始人、精简营销团队与多品牌机构的 AI 视频制作与营销工作台，整合品牌空间、可复用 AIGC 虚拟口播演员、口播与提示词双模式视频生成（接入 Seedance、Veo、Nano Banana 2 等模型）、生成前精确积分报价与发布前人工审阅本地 MP4 导出。付费工作台 $49/月起（无免费视频渲染档），另提供 6 款无需登录的免费短视频安全区与口播脚本规划工具（/tools）。英文网站。",
+      "needLogin": 1,
+      "needPay": 1,
+      "type": [
+        "AI 视频生成",
+        "AI 数字人"
+      ],
+      "source": "recommend",
+      "tags": [
+        "AI 口播视频",
+        "数字人",
+        "短视频营销",
+        "多品牌工作台"
+      ]
+    },
     "https://www.squibler.io": {
       "title": "Squibler",
       "intro": "人工智能辅助写作软件",
