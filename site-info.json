@@ -184,6 +184,24 @@
     }
   },
   "siteInfo": {
+    "https://healthvietnam.com": {
+      "type": [
+        "AI 智能体",
+        "AI 行业工具"
+      ],
+      "source": "recommend",
+      "title": "Health Vietnam",
+      "intro": "免费开源多语言医学科普、41 款临床营养计算器与零鉴权 Remote MCP。",
+      "desc": "覆盖 15 种语言的开源循证医学与健康知识库（8 个在线完整版本 + 7 个全球入口），提供 41 款浏览器端隐私保护健康/临床/营养计算器（其中 37 款可通过 OpenAPI 3.1 与零鉴权 Remote MCP 调用），以及 5 个可安装 SKILL.md 医疗营养 Agent Skills（CC BY 4.0，仅供健康科普与信息参考）。",
+      "repo": "healthvietnam/healthvietnam.com",
+      "tags": [
+        "MCP",
+        "Agent Skills",
+        "健康计算器",
+        "开源",
+        "多语言"
+      ]
+    },
     "https://302.ai": {
       "title": "302.AI",
       "intro": "全球顶级AI品牌汇集，按需付费，无月费。",
