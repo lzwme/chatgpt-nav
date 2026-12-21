@@ -4109,6 +4109,20 @@
       ],
       "needVerify": -1
     },
+    "https://imixai.xyz": {
+      "title": "MixAI",
+      "desc": "通过 OpenAI 兼容接口调用 Claude、DeepSeek、Qwen 等模型。模型广场可查看各分组的报价和支持的接口类型。",
+      "source": "recommend",
+      "needLogin": 1,
+      "needPay": 1,
+      "type": [
+        "AI 综合工具"
+      ],
+      "tags": [
+        "AI开放平台",
+        "API"
+      ]
+    },
     "https://immersivetranslate.com": {
       "type": [
         "AI 翻译工具",
