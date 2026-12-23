@@ -2183,7 +2183,9 @@
         "AI 提示词",
         "AI 国外工具",
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]socket hang up"
     },
     "https://copaw.agentscope.io": {
       "title": "CoPaw",
@@ -2313,7 +2315,7 @@
       "repo": "seven7763/DaoXE-AI",
       "star": 2,
       "needKey": 1,
-      "needVerify": 2,
+      "needVerify": 3,
       "errmsg": "[error][525]HTTP_525"
     },
     "https://dashtoon.com": {
@@ -3082,9 +3084,7 @@
         "AI驱动",
         "网站编辑器",
         "托管服务"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][200]<!DOCTYPE html>\n<html lang=\"en\">\n\n  <head>\n    \n    \n    \n    \n    \n    \n    \n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\n    \n    <link rel=\"preconnect\" href=\"https://cdn.j"
+      ]
     },
     "https://fullpeace.cn": {
       "title": "风平智能",
@@ -7334,7 +7334,7 @@
         "AI 翻译工具",
         "AI 写作助手"
       ],
-      "needVerify": 1,
+      "needVerify": 2,
       "errmsg": "[error][567]Unknown Status"
     },
     "https://synthesys.io/x": {
@@ -8247,9 +8247,7 @@
         "AI 文档办公",
         "AI 学习资源",
         "AI 写作助手"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][-1]read ECONNRESET"
+      ]
     },
     "https://writesonic.com": {
       "type": [
@@ -9042,7 +9040,7 @@
         "AI 视频生成",
         "AI 写作助手"
       ],
-      "needVerify": 1,
+      "needVerify": 2,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND www.creatifyone.com"
     },
     "https://www.creativefabrica.com/spark": {
@@ -11932,7 +11930,9 @@
       "type": [
         "AI 图像处理",
         "AI 国外工具"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]read ECONNRESET"
     },
     "https://www.zoho.com/sheet/whats-new/zohosheet6.html": {
       "title": "Zoho Sheet",
