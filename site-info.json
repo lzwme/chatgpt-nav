@@ -6492,6 +6492,27 @@
       "title": "Pulse",
       "desc": "AI 主持的市场调研平台，可大规模开展客户访谈。"
     },
+    "https://qcode.cc": {
+      "type": [
+        "AI 编程开发"
+      ],
+      "source": "recommend",
+      "title": "QCode.cc",
+      "intro": "面向 AI 编程工具的独立 API 服务。",
+      "desc": "QCode 是面向 Claude Code、Codex CLI、Gemini CLI 等 AI 编程工具的独立 API 服务，一个 Key 支持 Anthropic Messages、OpenAI 与 Gemini 协议，提供 api.qcode.cc、asia.qcode.cc、us.qcode.cc 分区接入；个人包月 ¥63 / 30 天起，按量包 ¥26 起（7 天有效）。",
+      "needLogin": 1,
+      "needKey": 1,
+      "needPay": 1,
+      "lang": "zh",
+      "tags": [
+        "API",
+        "API网关",
+        "Claude Code",
+        "Codex",
+        "OpenAI兼容",
+        "开发者"
+      ]
+    },
     "https://qidian.qq.com/module/service.html": {
       "title": "腾讯企点客服",
       "intro": "提供全面覆盖客户触点的智能在线客服系统，支持多通路融合沟通，提升企业客户服务效率。",
