@@ -2313,7 +2313,7 @@
       "repo": "seven7763/DaoXE-AI",
       "star": 2,
       "needKey": 1,
-      "needVerify": 4,
+      "needVerify": 5,
       "errmsg": "[error][525]HTTP_525"
     },
     "https://dashtoon.com": {
@@ -7332,7 +7332,7 @@
         "AI 翻译工具",
         "AI 写作助手"
       ],
-      "needVerify": 3,
+      "needVerify": 4,
       "errmsg": "[error][567]Unknown Status"
     },
     "https://synthesys.io/x": {
@@ -9038,7 +9038,7 @@
         "AI 视频生成",
         "AI 写作助手"
       ],
-      "needVerify": 3,
+      "needVerify": 4,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND www.creatifyone.com"
     },
     "https://www.creativefabrica.com/spark": {
