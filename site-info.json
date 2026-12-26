@@ -2681,6 +2681,22 @@
         "AI 绘图"
       ]
     },
+    "https://droprouter.com": {
+      "title": "DropRouter",
+      "desc": "预付费的多模型 API，兼容 OpenAI 和 Anthropic 客户端，可调用 GPT、Claude、Gemini 等文本、图像和视频模型，并显示每个模型的实时价格。",
+      "source": "recommend",
+      "needLogin": 1,
+      "needPay": 1,
+      "needKey": 1,
+      "lang": "en",
+      "type": [
+        "AI 综合工具"
+      ],
+      "tags": [
+        "AI开放平台",
+        "API"
+      ]
+    },
     "https://easyclaw.com": {
       "title": "EasyClaw",
       "desc": "macOS 体验专项优化的个人 AI 助手，专注安装体验与原生界面一致性，适合追求简洁稳定的个人用户。",
