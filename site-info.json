@@ -12521,6 +12521,22 @@
       "type": [
         "AI 写作助手"
       ]
+    },
+    "https://www.lynxflow.co": {
+      "title": "LynxFlow AI 工具导航",
+      "intro": "410 款人工精选双语 AI 工具导航与模型索引",
+      "desc": "LynxFlow 人工精选 410 款中英双语 AI 工具，覆盖 20 个分类，每日自动链接巡检，免登录零付费墙，开放 JSON 数据接口，配套双语技术与深度研究博客 blog.lynxflow.co。",
+      "lang": "zh",
+      "tags": [
+        "AI 导航",
+        "AI 工具",
+        "开源",
+        "开发者"
+      ],
+      "type": [
+        "AI 综合工具",
+        "AI 学习资源"
+      ]
     }
   }
 }
