@@ -12537,6 +12537,40 @@
         "AI 综合工具",
         "AI 学习资源"
       ]
+    },
+    "https://11book.ai": {
+      "type": [
+        "AI 综合工具"
+      ],
+      "title": "11book",
+      "intro": "一把 Key 调用 Claude 与 GPT 两大模型族的 API 网关，双协议直连，逐笔计费可查",
+      "desc": "11book 是多模型 API 网关：OpenAI 兼容（Chat Completions / Responses）与 Anthropic Messages 双协议，Claude Code、Codex CLI、Cursor 直连，改 base_url 即可接入。按量计费，余额永不过期，调用明细逐条可查、可导出；价格表公开到每个模型的输入/输出单价（Claude 线路约为官方牌价 34%、GPT 线路约 6.5%，分组牌价）。需注册、按量付费、需 Key。",
+      "needLogin": 1,
+      "needPay": 1,
+      "needKey": 1,
+      "tags": [
+        "API",
+        "Claude Code",
+        "计费透明",
+        "按量付费"
+      ]
+    },
+    "https://coderplan.ai": {
+      "type": [
+        "AI 综合工具"
+      ],
+      "title": "CoderPlan",
+      "intro": "面向 Vibe Coding 的按量计费 API 入口，缓存优化价格，逐笔明细",
+      "desc": "CoderPlan 面向 Claude Code、Cursor、Codex CLI、Gemini CLI 等 AI 编程客户端：包月级的价格按 API 用量付费（¥1=$1 额度），同样的模型、缓存优化后的价格；每次请求记录模型、tokens、缓存节省和费用，额度永不过期、未用可退。OpenAI 兼容与 Anthropic Messages 双协议。需注册、按量付费、需 Key。",
+      "needLogin": 1,
+      "needPay": 1,
+      "needKey": 1,
+      "tags": [
+        "API",
+        "Claude Code",
+        "计费透明",
+        "按量付费"
+      ]
     }
   }
 }
