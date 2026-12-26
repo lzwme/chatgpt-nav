@@ -7264,6 +7264,20 @@
         "AI 学习资源"
       ]
     },
+    "https://shukaplanet.com": {
+      "type": [
+        "AI 综合工具"
+      ],
+      "source": "recommend",
+      "title": "数卡星球",
+      "intro": "AI 订阅比价与选档工具。",
+      "desc": "汇总 ChatGPT Plus、Claude Pro、Gemini 等 AI 订阅在中文零售渠道的报价、质保口径与更新时间，提供会员/API 成本计算器与付款失败排障指南。查价无需登录；站方同时经营自营店，自营报价在列表中有明确标识。",
+      "tags": [
+        "AI 订阅",
+        "价格比较",
+        "选档"
+      ]
+    },
     "https://shutu.cn": {
       "star": 2,
       "needLogin": 1,
