@@ -46,7 +46,7 @@
 ❌ 已失效。会在失效一段时间后移除
 ```
 
-站点列表(937)：
+站点列表(938)：
 
 ### AI 智能体 (74)
 
@@ -868,8 +868,8 @@
 1. [[⭐] https://yige.baidu.com](https://yige.baidu.com) **文心一格。** 百度旗下AI艺术和创意辅助平台
 1. [[⭐] https://yunxiu.meitu.com/home](https://yunxiu.meitu.com/home) **美图云修。** 商业级AI影像处理工具
 1. [[⭐⭐💰] https://remove-watermark.org](https://remove-watermark.org) **iPurix - 轻松去除任何水印。** 几秒钟内获得干净、专业的图片。轻松移除水印——无需 Photoshop 技能
-1. [[💰🧑‍💻] https://imagera.ai](https://imagera.ai) **Imagera。** Imagera 是一个 AI 创作工作台：在 Sandbox 里并排使用多款主流图片和视频模型，生成前显示积分价格，所有结果保存在作品库；Character ID 让同一张脸或同一个产品在每个镜头里保持一致，还提供配音、声音克隆和音乐生成。需登录，按积分或订阅付费。
 1. [[💰🧑‍💻] https://beardstyles.org](https://beardstyles.org) **BeardStyles。** 上传自拍照即可用 AI 预览 23 种胡须/八字胡造型，适合在修剪、留长或去理发店前对比效果；另提供无需上传照片的脸型问答。脸型问答免费且无需登录，AI 照片预览需登录并使用积分，新账号有一次性体验额度，后续可按需购买。
+1. [[💰🧑‍💻] https://imagera.ai](https://imagera.ai) **Imagera。** Imagera 是一个 AI 创作工作台：在 Sandbox 里并排使用多款主流图片和视频模型，生成前显示积分价格，所有结果保存在作品库；Character ID 让同一张脸或同一个产品在每个镜头里保持一致，还提供配音、声音克隆和音乐生成。需登录，按积分或订阅付费。
 1. [[💰🧑‍💻] https://imgdesk.org](https://imgdesk.org) **ImgDesk。** 在线 AI 图片创作与编辑工具，支持文字描述和参考图片输入，适用于人像、商品图、视觉风格探索和图片编辑。采用一次性积分包付费，不自动续费，具体消耗以工具页为准，生成结果需自行审核。
 1. [[💰] https://whatwillmybabylooklikeai.com](https://whatwillmybabylooklikeai.com) **What Will My Baby Look Like AI。** 情侣各上传一张清晰照片，AI 画出 2 张融合双方五官的孩子图片，可选女孩、男孩、双胞胎或随机，年龄从 9 个月到 25 岁。仅供娱乐，不是遗传预测。首组为带水印的免费预览（无需登录），2 张高清图一次性 $2.99。
 1. [[🚀] https://changestyleai.com](https://changestyleai.com) **Change Style AI。** 人工智能多风格肖像生成器！能够AI生成30种照片
@@ -1286,8 +1286,8 @@
 1. [[⭐] https://www.yanbiai.com](https://www.yanbiai.com) **言笔AI。** 言笔AI是一款基于AI大模型驱动的智能写作工具，支持多种写作场景，如文章创作、论文写作、PPT制作及公文撰写等。它通过提供免费的AI写作服务，帮助用户快速生成高质量的内容，避免重复内容，提升文案效果。言笔AI已为10,000+创作者提供服务，成功生成288,736,788字文案，具有高用户评价，值得信赖。
 1. [[⭐] https://xiezuocat.com](https://xiezuocat.com) **秘塔写作猫。** 写作猫是新一代交互式中英文写作辅助平台，集智能文本纠错、改写润色、自动续写、智能配图为一体。
 1. [[⭐] https://zuojia.baidu.com](https://zuojia.baidu.com) **百度作家平台。** 百度作家平台是一个AI智能创作工具，提供多种功能，包括AI助手、对话有问必答、AI续写等。用户可以使用该平台进行写作创作，包括小说设定、润色、角色起名等。平台还提供作品管理、收益分析等功能。百度作家平台适用于想要提升写作效率和创作质量的作者。
-1. [[💰🧑‍💻] https://kdpbook.io](https://kdpbook.io) **kdpbook.io。** kdpbook.io 是面向亚马逊 KDP 的 AI 图书工作室，在对话中描述一本书（或导入自己的书稿），即可自动写作、配图（角色保持一致）并排版，导出内页 PDF、全包封面 PDF、Kindle EPUB 和上架信息表。注册赠送 2000 积分；免费额度导出的文件带预览水印，付费方案可无水印导出并含商用授权。为独立产品，与亚马逊无关联。
 1. [[💰🧑‍💻] https://hidaydream.com](https://hidaydream.com) **白日梦想家 Story。** 中文 AI 文字角色扮演和互动小说网站。可从故事书架选书扮演主角，也可自建人物、世界设定与开场；你写行动和对白，AI 写其他角色的反应和后续剧情，支持存档与撤回重写。首页三本书前 10 回免注册试玩；自由输入和 AI 续写需登录，注册送 50 轮，另有付费轮数包。
+1. [[💰🧑‍💻] https://kdpbook.io](https://kdpbook.io) **kdpbook.io。** kdpbook.io 是面向亚马逊 KDP 的 AI 图书工作室，在对话中描述一本书（或导入自己的书稿），即可自动写作、配图（角色保持一致）并排版，导出内页 PDF、全包封面 PDF、Kindle EPUB 和上架信息表。注册赠送 2000 积分；免费额度导出的文件带预览水印，付费方案可无水印导出并含商用授权。为独立产品，与亚马逊无关联。
 1. [[💰🧑‍💻] https://thestoryshack.com/writer/ai-assisted-writing/](https://thestoryshack.com/writer/ai-assisted-writing/) **Quarry。** 将章节与人物、地点等设定关联起来。作者可通过 MCP 授权外部 AI 助手对照设定检查情节，例如核对人物在不同章节中的行踪。提供免费方案。
 1. [[⭐⭐⭐🚀] https://gemini.google.com](https://gemini.google.com) **Gemini。** 认识 Gemini：Google 旗下的 AI 助理。在写作、规划和开展头脑风暴等方面获得帮助。体验生成式 AI 的强大功能。在这里可以在线体验谷歌最先进的 Gemini3、Nano Banana 等顶级模型。
 1. [[🚀] https://monica.im](https://monica.im) **Moncia。** Monica是由ChatGPT API提供支持的Chrome扩展程序，旨在成为您的个人AI助手，实现轻松聊天和文案编写。
@@ -1380,7 +1380,7 @@ Memkey的定价信息请查阅官方网站。该产品定位于提升团队的�
 1. [[⭐] https://work.duiopen.com](https://work.duiopen.com) **麦耳会记。** 麦耳会记是一款集实时语音转写、实时翻译和 AI 辅助写作功能为一体的 AI 办公助手。它可以用于办公会议、学生网课、客户访谈录音等场景。软件支持边录音、边转写，录音结束后，音频、文本实时同步至 PC 端、手机端。采用云端存储资料的方式，无论是办公、地铁，还是旅游途中，都可以随时随地查看文档或音频。麦耳会记还提供实时字幕同传功能，帮助听力受损人士更好地参与会议。
 1. [[⭐] https://www.notta.ai](https://www.notta.ai) **Notta。** Notta可以在在线会议、面对面销售会议等场景中快速转录您的音频或视频文件为文字内容。
 
-### AI 综合工具 (94)
+### AI 综合工具 (95)
 
 1. [[⭐⭐⭐] https://agnes-ai.com](https://agnes-ai.com) **Agnes AI。** Agnes 文本、图像和视频系列模型 API 免费试用中！Sapiens AI 是新加坡本土模型公司，也是 Agnes AI 的母公司，专注于打造先进的多模态模型，驱动下一代创意与交互应用。
 1. [[⭐⭐⭐] https://aibenchy.com/zh/](https://aibenchy.com/zh/) **AI BENCHY 排行榜。** AI 基准排行榜，帮你看清哪些模型得分最高、在多次运行中更稳定，以及哪些模型最值得花这笔钱。
@@ -1466,6 +1466,7 @@ Memkey的定价信息请查阅官方网站。该产品定位于提升团队的�
 1. [[💰🔑🧑‍💻] https://modelrush.ai](https://modelrush.ai) **ModelRush。** 面向开发者的 AI 模型 API：一个密钥调用视频、图像、语音和文本模型，包括 Wan 3、Seedance 2.5、HappyWan 等。预充值按量付费，无需订阅。
 1. [[💰🔑🧑‍💻] https://pickleportapi.com](https://pickleportapi.com) **川行 PicklePort。** 多模型 API 接入服务：注册并充值后按模型分组创建 API 密钥，可在编程助手或自建应用中调用 GPT、Claude、Gemini 等模型；兼容 OpenAI 与 Anthropic Messages，价格按每百万 token 公开，支持支付宝购买兑换码。仅限成年人使用。
 1. [[💰🔑🧑‍💻] https://teapotrouter.com](https://teapotrouter.com) **Teapot Router。** Teapot Router 是面向 Claude Code 等编程客户端的 API 网关，Anthropic 与 OpenAI 双协议兼容，改 base_url 即可接入。每笔请求的模型、tokens、缓存命中与实收金额均有逐笔日志，价格表机读公开，可自行对账；余额永不过期，没用完可退。需注册、按量付费、需 Key。
+1. [[💰🔑🧑‍💻] https://tokenlynk.online](https://tokenlynk.online) **飞梁API。** 可按模型和分组查看输入、输出及缓存读取价格，提供机器可读的公开价目表。调用需注册、创建密钥并付费。仅限支持地区，不向中国大陆境内用户提供服务。
 1. [[💰🔑🧑‍💻] https://www.cscxigua.com](https://www.cscxigua.com) **水果 AI 中转站。** 第三方多模型 API 中转服务，接口兼容 OpenAI 与 Anthropic 两种调用格式，一个密钥可调用 Claude、GPT、Gemini、DeepSeek 等模型。需注册登录创建密钥，按实际用量从美元余额扣减，支持支付宝充值，余额不过期；也提供官方 AI 会员代充。
 1. [[💰🔑🧑‍💻] https://y-api.bestvirtualgoods.com](https://y-api.bestvirtualgoods.com) **Y-API。** Y-API 是 OpenAI 兼容的大模型 API 服务，以 GLM、Kimi、Qwen、MiniMax 等国产模型为主，改两行 base_url 即可迁移；充 1 美元得 10 美元额度，部分模型免费调用，无最低消费，Cline、Roo Code、Continue、LibreChat 等客户端实测可用，兼容性矩阵公开可查。需注册、按量付费、需 Key。
 1. [[⭐⭐🔐🧑‍💻] https://www.chatallais.com](https://www.chatallais.com) **星界AI|一站式AIGC平台。** 一站式AIGC平台，集成Chatgpt、Claude、ChatGLM、Midjourney、DALL-E、Flux.1、Suno等全网顶级AI大模型，实现文本创作、图片生成、音乐创作一站式生成。

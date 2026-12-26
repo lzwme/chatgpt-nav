@@ -7815,9 +7815,11 @@
       "needPay": 1,
       "tags": [
         "API",
-        "模型价格",
+        "中转",
+        "OpenAI兼容",
         "按量付费"
-      ]
+      ],
+      "lang": "zh"
     },
     "https://tokenrhythm.studio": {
       "title": "基元律动",
