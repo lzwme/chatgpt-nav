@@ -184,6 +184,23 @@
     }
   },
   "siteInfo": {
+    "https://11book.ai": {
+      "type": [
+        "AI 综合工具"
+      ],
+      "title": "11book",
+      "intro": "一把 Key 调用 Claude 与 GPT 两大模型族的 API 网关，双协议直连，逐笔计费可查",
+      "desc": "11book 是多模型 API 网关：OpenAI 兼容（Chat Completions / Responses）与 Anthropic Messages 双协议，Claude Code、Codex CLI、Cursor 直连，改 base_url 即可接入。按量计费，余额永不过期，调用明细逐条可查、可导出；价格表公开到每个模型的输入/输出单价（Claude 线路约为官方牌价 34%、GPT 线路约 6.5%，分组牌价）。需注册、按量付费、需 Key。",
+      "needLogin": 1,
+      "needPay": 1,
+      "needKey": 1,
+      "tags": [
+        "API",
+        "Claude Code",
+        "计费透明",
+        "按量付费"
+      ]
+    },
     "https://302.ai": {
       "title": "302.AI",
       "intro": "全球顶级AI品牌汇集，按需付费，无月费。",
@@ -1080,6 +1097,23 @@
       ],
       "star": 3,
       "needVPN": true
+    },
+    "https://beardstyles.org": {
+      "title": "BeardStyles",
+      "intro": "上传自拍照，用 AI 预览胡须和八字胡造型。",
+      "desc": "上传自拍照即可用 AI 预览 23 种胡须/八字胡造型，适合在修剪、留长或去理发店前对比效果；另提供无需上传照片的脸型问答。脸型问答免费且无需登录，AI 照片预览需登录并使用积分，新账号有一次性体验额度，后续可按需购买。",
+      "lang": "en",
+      "type": [
+        "AI 图像处理"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needPay": 1,
+      "tags": [
+        "图片编辑",
+        "照片编辑",
+        "创意"
+      ]
     },
     "https://bearly.ai": {
       "type": [
@@ -2086,6 +2120,23 @@
         "AI 编程开发"
       ]
     },
+    "https://coderplan.ai": {
+      "type": [
+        "AI 综合工具"
+      ],
+      "title": "CoderPlan",
+      "intro": "面向 Vibe Coding 的按量计费 API 入口，缓存优化价格，逐笔明细",
+      "desc": "CoderPlan 面向 Claude Code、Cursor、Codex CLI、Gemini CLI 等 AI 编程客户端：包月级的价格按 API 用量付费（¥1=$1 额度），同样的模型、缓存优化后的价格；每次请求记录模型、tokens、缓存节省和费用，额度永不过期、未用可退。OpenAI 兼容与 Anthropic Messages 双协议。需注册、按量付费、需 Key。",
+      "needLogin": 1,
+      "needPay": 1,
+      "needKey": 1,
+      "tags": [
+        "API",
+        "Claude Code",
+        "计费透明",
+        "按量付费"
+      ]
+    },
     "https://codewhale.net": {
       "title": "CodeWhale",
       "desc": "为 DeepSeek V4 而生的终端编程智能体：用一部成文的规则集和实时的工具反馈把模型包起来，让它能在长时间的工具调用任务里不漂移地走完整轮。MIT 开源。",
@@ -2255,6 +2306,21 @@
       "type": [
         "AI 视频生成",
         "AI 绘图"
+      ]
+    },
+    "https://crestgeo.com": {
+      "title": "CrestGeo",
+      "intro": "AI 品牌可见度抽样与网站技术检查，查看 AI 助手如何提及你的品牌。",
+      "desc": "输入品牌名或店铺名，可抽样查看豆包等 AI 助手是否提及品牌、描述是否准确及推荐了谁；输入网址可检查 robots.txt、JSON-LD、llms.txt、标题、摘要与 sitemap 等网站技术信号。提供免费分数与主要发现，不承诺收录或排名。",
+      "lang": "zh",
+      "type": [
+        "AI 行业工具"
+      ],
+      "source": "recommend",
+      "tags": [
+        "SEO",
+        "营销",
+        "品牌"
       ]
     },
     "https://crikk.com": {
@@ -3787,11 +3853,9 @@
       "source": "recommend",
       "needVerify": 1,
       "tags": [
-        "室内设计",
-        "家居装饰",
-        "挂画",
-        "组合挂画",
-        "公有领域"
+        "设计",
+        "艺术灵感",
+        "创意"
       ]
     },
     "https://herdr.dev": {
@@ -3817,6 +3881,23 @@
       "sort": 80,
       "needVerify": -1,
       "desc": "基于 Hermes Agent 英文文档网站同步翻译的在线中文文档网站"
+    },
+    "https://hidaydream.com": {
+      "title": "白日梦想家 Story",
+      "intro": "AI 互动小说与文字角色扮演，你演主角，AI 续写其他角色与剧情。",
+      "desc": "中文 AI 文字角色扮演和互动小说网站。可从故事书架选书扮演主角，也可自建人物、世界设定与开场；你写行动和对白，AI 写其他角色的反应和后续剧情，支持存档与撤回重写。首页三本书前 10 回免注册试玩；自由输入和 AI 续写需登录，注册送 50 轮，另有付费轮数包。",
+      "lang": "zh",
+      "type": [
+        "AI 写作助手"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needPay": 1,
+      "tags": [
+        "AI写作",
+        "小说写作辅助",
+        "角色扮演"
+      ]
     },
     "https://hiwaifu.com": {
       "type": [
@@ -4081,12 +4162,13 @@
       "needLogin": 1,
       "needPay": 1,
       "tags": [
-        "文生图",
-        "文生视频",
+        "图像生成",
+        "视频生成",
         "图生视频",
         "AI配音",
-        "角色一致性"
-      ]
+        "文生图"
+      ],
+      "lang": "en"
     },
     "https://imagine.meta.com": {
       "title": "Imagine with Meta",
@@ -4114,6 +4196,23 @@
       "needVerify": 7,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND img.logosc.cn",
       "hide": 1
+    },
+    "https://imgdesk.org": {
+      "title": "ImgDesk",
+      "intro": "在线 AI 图片创作与编辑工作台，支持文字描述和参考图片输入。",
+      "desc": "在线 AI 图片创作与编辑工具，支持文字描述和参考图片输入，适用于人像、商品图、视觉风格探索和图片编辑。采用一次性积分包付费，不自动续费，具体消耗以工具页为准，生成结果需自行审核。",
+      "lang": "en",
+      "type": [
+        "AI 图像处理"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needPay": 1,
+      "tags": [
+        "图像生成",
+        "图片编辑",
+        "创意"
+      ]
     },
     "https://imglarger.com": {
       "title": "Imglarger",
@@ -4157,7 +4256,9 @@
       "tags": [
         "AI开放平台",
         "API"
-      ]
+      ],
+      "needKey": 1,
+      "lang": "zh"
     },
     "https://immersivetranslate.com": {
       "type": [
@@ -4574,9 +4675,8 @@
       "desc": "在浏览器中输入示例 JSON 或已脱敏的 curl 命令，查看转换后的 JSON、curl 和逐项字段变更说明。转换工具免费，无需注册或提供密钥。",
       "tags": [
         "API",
-        "OpenAI",
-        "Anthropic",
-        "JSON"
+        "开发者",
+        "效率工具"
       ]
     },
     "https://languagetool.org": {
@@ -5186,7 +5286,8 @@
         "销售",
         "智能体",
         "营销"
-      ]
+      ],
+      "lang": "en"
     },
     "https://mimo.xiaomi.com/zh/mimocode": {
       "title": "MiMo Code",
@@ -5274,6 +5375,25 @@
       ],
       "title": "墨刀AI",
       "desc": "墨刀AI是国内知名产品设计协作平台「墨刀」最新推出的AI产品原型设计助手，帮助产品设计人高效实现和落地创意，激发无限创造力。"
+    },
+    "https://modelrush.ai": {
+      "title": "ModelRush",
+      "intro": "面向开发者的多模态 AI 模型 API，一个密钥调用视频、图像、语音与文本模型。",
+      "desc": "面向开发者的 AI 模型 API：一个密钥调用视频、图像、语音和文本模型，包括 Wan 3、Seedance 2.5、HappyWan 等。预充值按量付费，无需订阅。",
+      "lang": "en",
+      "type": [
+        "AI 综合工具"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needKey": 1,
+      "needPay": 1,
+      "tags": [
+        "API",
+        "API开放平台",
+        "按量付费",
+        "视频生成"
+      ]
     },
     "https://modelscope.cn/studios/Damo_XR_Lab/motionshop/summary": {
       "title": "Motionshop",
@@ -6122,6 +6242,25 @@
       ],
       "type": [
         "AI 编程开发"
+      ]
+    },
+    "https://pickleportapi.com": {
+      "title": "川行 PicklePort",
+      "intro": "按量付费的多模型 API 接入服务，支持 OpenAI 兼容与 Anthropic Messages。",
+      "desc": "多模型 API 接入服务：注册并充值后按模型分组创建 API 密钥，可在编程助手或自建应用中调用 GPT、Claude、Gemini 等模型；兼容 OpenAI 与 Anthropic Messages，价格按每百万 token 公开，支持支付宝购买兑换码。仅限成年人使用。",
+      "lang": "zh",
+      "type": [
+        "AI 综合工具"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needKey": 1,
+      "needPay": 1,
+      "needVerify": -1,
+      "tags": [
+        "API",
+        "中转",
+        "按量付费"
       ]
     },
     "https://picoclaw.io": {
@@ -7528,6 +7667,23 @@
       "desc": "TheB.AI是一款全能的人工智能平台。可以访问一系列创新的模型，涵盖先进的语言模型、强大的图像模型等等。",
       "needVPN": 1
     },
+    "https://thestoryshack.com/writer/ai-assisted-writing/": {
+      "title": "Quarry",
+      "intro": "小说写作与设定管理（英文介绍页）",
+      "desc": "将章节与人物、地点等设定关联起来。作者可通过 MCP 授权外部 AI 助手对照设定检查情节，例如核对人物在不同章节中的行踪。提供免费方案。",
+      "lang": "en",
+      "tags": [
+        "AI写作",
+        "小说写作辅助",
+        "MCP"
+      ],
+      "type": [
+        "AI 写作助手"
+      ],
+      "needLogin": 1,
+      "source": "recommend",
+      "needPay": 1
+    },
     "https://tianyin.163.com": {
       "type": [
         "AI 视频生成"
@@ -7578,6 +7734,24 @@
         "会议记录",
         "学习笔记",
         "模型"
+      ]
+    },
+    "https://tinymusic.ai": {
+      "title": "TinyMusic",
+      "intro": "AI 歌曲生成器：输入描述或歌词生成带人声/伴奏的完整歌曲。",
+      "desc": "AI 歌曲生成器，输入描述或歌词可生成带人声或纯伴奏的完整歌曲，支持改词、换人声、延长尾奏，并提供 8-bit 芯片音乐、音效、人声分离和 MP3/WAV 导出。注册送 20 credits（约 3 首），无需信用卡；另有订阅与一次性积分包。",
+      "lang": "en",
+      "type": [
+        "AI 语音生成"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needPay": 1,
+      "tags": [
+        "音乐",
+        "音乐制作",
+        "创作",
+        "艺术灵感"
       ]
     },
     "https://tldraw.dev": {
@@ -7690,6 +7864,21 @@
         "AI 国外工具"
       ],
       "needVerify": -1
+    },
+    "https://traductortotal.com": {
+      "title": "Traductor Total",
+      "intro": "西班牙语界面的在线 OCR 与 AI 图片/文档翻译工具，免费免注册。",
+      "desc": "西班牙语界面的免费在线工具，可识别图片中的文字（OCR）并翻译为西班牙语或其他语言，也支持翻译整张图片、PDF、字幕和音频，保留原有排版或输出文本。无需注册，图片单文件上限 10 MB。",
+      "lang": "es",
+      "type": [
+        "AI 翻译工具"
+      ],
+      "source": "recommend",
+      "tags": [
+        "翻译",
+        "OCR",
+        "效率工具"
+      ]
     },
     "https://translate.alibaba.com": {
       "type": [
@@ -9154,6 +9343,25 @@
       "desc": "Spark让您只需输入您的提示，就可以开始生成图片。平台目前已经拥有一个强大的社区，让您可以获得关注者和设计反馈。",
       "needVPN": 1
     },
+    "https://www.cscxigua.com": {
+      "title": "水果 AI 中转站",
+      "intro": "第三方多模型 API 中转：一个密钥接入 Claude、GPT、Gemini、DeepSeek，按量付费。",
+      "desc": "第三方多模型 API 中转服务，接口兼容 OpenAI 与 Anthropic 两种调用格式，一个密钥可调用 Claude、GPT、Gemini、DeepSeek 等模型。需注册登录创建密钥，按实际用量从美元余额扣减，支持支付宝充值，余额不过期；也提供官方 AI 会员代充。",
+      "lang": "zh",
+      "type": [
+        "AI 综合工具"
+      ],
+      "source": "recommend",
+      "needLogin": 1,
+      "needKey": 1,
+      "needPay": 1,
+      "tags": [
+        "API",
+        "中转",
+        "OpenAI兼容",
+        "按量付费"
+      ]
+    },
     "https://www.cursor.com/cn": {
       "title": "Cursor",
       "intro": "Cursor是AI-first的代码编辑器，为强大的AI进行了配对编程。",
@@ -10242,6 +10450,21 @@
       "title": "Loom",
       "desc": "使用 Loom AI 录制更好、更快的视频消息，让您的工作更加高效。"
     },
+    "https://www.lynxflow.co": {
+      "title": "LynxFlow AI 工具导航",
+      "intro": "410 款人工精选双语 AI 工具导航与模型索引",
+      "desc": "LynxFlow 人工精选 410 款中英双语 AI 工具，覆盖 20 个分类，每日自动链接巡检，免登录零付费墙，开放 JSON 数据接口，配套双语技术与深度研究博客 blog.lynxflow.co。",
+      "lang": "zh",
+      "tags": [
+        "AI 工具",
+        "开源",
+        "开发者"
+      ],
+      "type": [
+        "AI 综合工具",
+        "AI 学习资源"
+      ]
+    },
     "https://www.machinetranslation.com": {
       "title": "MachineTranslation",
       "intro": "快速可靠的机器翻译服务",
@@ -11231,7 +11454,7 @@
     "https://www.spokesx.com": {
       "title": "SpokesX",
       "intro": "AI 发言人口播视频制作与多品牌短视频营销工作台",
-      "desc": "面向独立创始人、精简营销团队与多品牌机构的 AI 视频制作与营销工作台，整合品牌空间、可复用 AIGC 虚拟口播演员、口播与提示词双模式视频生成（接入 Seedance、Veo、Nano Banana 2 等模型）、生成前精确积分报价与发布前人工审阅本地 MP4 导出。付费工作台 $49/月起（无免费视频渲染档），另提供 6 款无需登录的免费短视频安全区与口播脚本规划工具（/tools）。英文网站。",
+      "desc": "面向独立创始人、精简营销团队与多品牌机构的 AI 视频制作与营销工作台，整合品牌空间、可复用 AIGC 虚拟口播演员、口播与提示词双模式视频生成（接入 Seedance、Veo、Nano Banana 2 等模型）、生成前精确积分报价与发布前人工审阅本地 MP4 导出。付费工作台 $49/月起（无免费视频渲染档），另提供 6 款无需登录的免费短视频安全区与口播脚本规划工具（/tools）。",
       "needLogin": 1,
       "needPay": 1,
       "type": [
@@ -11240,11 +11463,12 @@
       ],
       "source": "recommend",
       "tags": [
-        "AI 口播视频",
         "数字人",
-        "短视频营销",
-        "多品牌工作台"
-      ]
+        "视频生成",
+        "短视频",
+        "营销"
+      ],
+      "lang": "en"
     },
     "https://www.squibler.io": {
       "title": "Squibler",
@@ -11313,22 +11537,6 @@
         "AI 写作助手",
         "AI 行业工具"
       ]
-    },
-    "https://thestoryshack.com/writer/ai-assisted-writing/": {
-      "title": "Quarry",
-      "intro": "小说写作与设定管理（英文介绍页）",
-      "desc": "将章节与人物、地点等设定关联起来。作者可通过 MCP 授权外部 AI 助手对照设定检查情节，例如核对人物在不同章节中的行踪。提供免费方案。",
-      "lang": "en",
-      "tags": [
-        "小说写作",
-        "世界观设定",
-        "MCP"
-      ],
-      "type": [
-        "AI 写作助手"
-      ],
-      "needLogin": 1,
-      "source": "recommend"
     },
     "https://www.sudowrite.com": {
       "title": "Sudowrite",
@@ -12520,56 +12728,6 @@
       ],
       "type": [
         "AI 写作助手"
-      ]
-    },
-    "https://www.lynxflow.co": {
-      "title": "LynxFlow AI 工具导航",
-      "intro": "410 款人工精选双语 AI 工具导航与模型索引",
-      "desc": "LynxFlow 人工精选 410 款中英双语 AI 工具，覆盖 20 个分类，每日自动链接巡检，免登录零付费墙，开放 JSON 数据接口，配套双语技术与深度研究博客 blog.lynxflow.co。",
-      "lang": "zh",
-      "tags": [
-        "AI 导航",
-        "AI 工具",
-        "开源",
-        "开发者"
-      ],
-      "type": [
-        "AI 综合工具",
-        "AI 学习资源"
-      ]
-    },
-    "https://11book.ai": {
-      "type": [
-        "AI 综合工具"
-      ],
-      "title": "11book",
-      "intro": "一把 Key 调用 Claude 与 GPT 两大模型族的 API 网关，双协议直连，逐笔计费可查",
-      "desc": "11book 是多模型 API 网关：OpenAI 兼容（Chat Completions / Responses）与 Anthropic Messages 双协议，Claude Code、Codex CLI、Cursor 直连，改 base_url 即可接入。按量计费，余额永不过期，调用明细逐条可查、可导出；价格表公开到每个模型的输入/输出单价（Claude 线路约为官方牌价 34%、GPT 线路约 6.5%，分组牌价）。需注册、按量付费、需 Key。",
-      "needLogin": 1,
-      "needPay": 1,
-      "needKey": 1,
-      "tags": [
-        "API",
-        "Claude Code",
-        "计费透明",
-        "按量付费"
-      ]
-    },
-    "https://coderplan.ai": {
-      "type": [
-        "AI 综合工具"
-      ],
-      "title": "CoderPlan",
-      "intro": "面向 Vibe Coding 的按量计费 API 入口，缓存优化价格，逐笔明细",
-      "desc": "CoderPlan 面向 Claude Code、Cursor、Codex CLI、Gemini CLI 等 AI 编程客户端：包月级的价格按 API 用量付费（¥1=$1 额度），同样的模型、缓存优化后的价格；每次请求记录模型、tokens、缓存节省和费用，额度永不过期、未用可退。OpenAI 兼容与 Anthropic Messages 双协议。需注册、按量付费、需 Key。",
-      "needLogin": 1,
-      "needPay": 1,
-      "needKey": 1,
-      "tags": [
-        "API",
-        "Claude Code",
-        "计费透明",
-        "按量付费"
       ]
     }
   }
