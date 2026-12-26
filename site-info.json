@@ -7802,6 +7802,23 @@
       "errmsg": "[error][400]Bad Request",
       "hide": 1
     },
+    "https://tokenlynk.online": {
+      "type": [
+        "AI 综合工具"
+      ],
+      "source": "recommend",
+      "title": "飞梁API",
+      "intro": "面向开发者的第三方多模型 API 服务。",
+      "desc": "可按模型和分组查看输入、输出及缓存读取价格，提供机器可读的公开价目表。调用需注册、创建密钥并付费。仅限支持地区，不向中国大陆境内用户提供服务。",
+      "needLogin": 1,
+      "needKey": 1,
+      "needPay": 1,
+      "tags": [
+        "API",
+        "模型价格",
+        "按量付费"
+      ]
+    },
     "https://tokenrhythm.studio": {
       "title": "基元律动",
       "desc": "注册送68元额度！统一接入多家 AI 模型，支持 OpenAI 与 Anthropic 协议，并提供模型发现、用量统计和调用体验。",
