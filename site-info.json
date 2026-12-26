@@ -2234,7 +2234,9 @@
         "AI 提示词",
         "AI 国外工具",
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][202]<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fai-prompt-library&y=ipr:3.42.157.139:1798314708.176\"></meta></head></html>"
     },
     "https://copaw.agentscope.io": {
       "title": "CoPaw",
@@ -2379,7 +2381,7 @@
       "repo": "seven7763/DaoXE-AI",
       "star": 2,
       "needKey": 1,
-      "needVerify": 5,
+      "needVerify": 6,
       "errmsg": "[error][525]HTTP_525"
     },
     "https://dashtoon.com": {
@@ -2803,7 +2805,9 @@
       "type": [
         "AI 文档办公",
         "AI 学习资源"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][404]Not Found"
     },
     "https://exp.volcengine.com/ark": {
       "title": "火山方舟",
@@ -3851,7 +3855,6 @@
         "AI 国外工具"
       ],
       "source": "recommend",
-      "needVerify": 1,
       "tags": [
         "设计",
         "艺术灵感",
@@ -7575,9 +7578,7 @@
         "AI 学习资源",
         "AI 翻译工具",
         "AI 写作助手"
-      ],
-      "needVerify": 4,
-      "errmsg": "[error][567]Unknown Status"
+      ]
     },
     "https://synthesys.io/x": {
       "title": "Synthesys X",
@@ -9351,7 +9352,7 @@
         "AI 视频生成",
         "AI 写作助手"
       ],
-      "needVerify": 4,
+      "needVerify": 5,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND www.creatifyone.com"
     },
     "https://www.creativefabrica.com/spark": {
@@ -12294,7 +12295,9 @@
       "type": [
         "AI 图像处理",
         "AI 国外工具"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]read ECONNRESET"
     },
     "https://www.zoho.com/sheet/whats-new/zohosheet6.html": {
       "title": "Zoho Sheet",
