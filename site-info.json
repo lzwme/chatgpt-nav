@@ -11212,6 +11212,22 @@
         "AI 行业工具"
       ]
     },
+    "https://thestoryshack.com/writer/ai-assisted-writing/": {
+      "title": "Quarry",
+      "intro": "小说写作与设定管理（英文介绍页）",
+      "desc": "将章节与人物、地点等设定关联起来。作者可通过 MCP 授权外部 AI 助手对照设定检查情节，例如核对人物在不同章节中的行踪。提供免费方案。",
+      "lang": "en",
+      "tags": [
+        "小说写作",
+        "世界观设定",
+        "MCP"
+      ],
+      "type": [
+        "AI 写作助手"
+      ],
+      "needLogin": 1,
+      "source": "recommend"
+    },
     "https://www.sudowrite.com": {
       "title": "Sudowrite",
       "intro": "您一直期待的非评判性、永不枯竭创意的AI写作伙伴",
