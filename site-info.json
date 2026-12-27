@@ -10407,6 +10407,7 @@
       "title": "零一万物",
       "desc": "零一万物是由李开复老师创办的，致力于成为一家由技术愿景驱动、拥有卓越中国工程底蕴的创新企业，推动以基座大模型为突破的AI 2.0掀起技术、平台到应用多个层面的革命。"
     },
+    "https://www.lobbyclip.com": {"type": ["AI \u89c6\u9891\u751f\u6210"], "source": "recommend", "title": "LobbyClip", "intro": "Turn two photos into a short duo AI video.", "desc": "Upload two photos of friends, couples or pets, choose a template, and download a short duo AI video. Paid per video, no subscription. The free photo-layout preview is not AI generation. Eligible Google accounts may get one limited 3-second 480p trial, subject to window and capacity.", "needLogin": 1, "needPay": 1, "needVerify": 1},
     "https://www.logoai.com": {
       "title": "LogoAI",
       "intro": "让AI为您设计全新Logo与品牌",
