@@ -7819,6 +7819,21 @@
       ],
       "lang": "zh"
     },
+    "https://tokenmost.com": {
+      "title": "TokenMost",
+      "intro": "AI 大模型免费额度与折扣情报站",
+      "desc": "TokenMost 收录 280+ 条 AI 大模型免费额度、试用积分与折扣权益，每条附官方页面与核验日期；提供额度对比、用量比价与 deals.json/llms.txt/RSS 开放数据，免登录免费使用。",
+      "lang": "zh",
+      "tags": [
+        "AI 额度",
+        "免费额度",
+        "开发者"
+      ],
+      "type": [
+        "AI 学习资源",
+        "AI 编程开发"
+      ]
+    },
     "https://tokenrhythm.studio": {
       "title": "基元律动",
       "desc": "注册送68元额度！统一接入多家 AI 模型，支持 OpenAI 与 Anthropic 协议，并提供模型发现、用量统计和调用体验。",
