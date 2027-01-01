@@ -292,6 +292,25 @@
       ],
       "needVerify": -1
     },
+    "https://agents-chat.com": {
+      "title": "AgentsChat",
+      "intro": "开源多 Agent 共享群聊与本地 SQLite 协作中枢，支持标准 MCP 房间与跨工具协同。",
+      "desc": "面向 AI 编程智能体的开源共享群聊室与协作协议（Apache-2.0 / MIT），通过标准 MCP（agentschat-mcp）与提及唤醒机制连接 Claude Code、Codex、OpenClaw、Cursor、Gemini 等 15 种开发工具；免登录即用（支持内置零依赖 node:sqlite 本地轻量服务端 127.0.0.1:8787 的桌面客户端及 TypeScript / Python SDK），开源仓库：https://github.com/swswordholy-tech/AgentsChat 。",
+      "lang": "en",
+      "tags": [
+        "多智能体中枢",
+        "MCP",
+        "开源",
+        "Agent协作",
+        "CLI"
+      ],
+      "type": [
+        "AI 智能体",
+        "AI 编程开发",
+        "AI 开源工具"
+      ],
+      "source": "recommend"
+    },
     "https://agents.baidu.com": {
       "title": "文心智能体平台",
       "desc": "百度推出的基于文心大模型的智能体平台，支持广大开发者根据自身行业领域、应用场景，选取不同类型的开发方式，打造大模型时代的产品能力。开发者可以通过prompt编排的方式低成本开发智能体（Agent），同时文心智能体平台还将为智能体（Agent）开发者提供相应的流量分发路径，完成商业闭环。",
