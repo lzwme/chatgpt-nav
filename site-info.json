@@ -700,6 +700,15 @@
         "AI 绘图"
       ]
     },
+    "https://altworthy.com/is-there-an-ai-for": {
+      "title": "Altworthy",
+      "desc": "按写作、翻译、阅读论文等任务查找科技巨头以外的 AI 工具，比较价格、许可和所有权，并查看信息来源。",
+      "lang": "en",
+      "type": [
+        "AI 综合工具"
+      ],
+      "source": "recommend"
+    },
     "https://alma.now": {
       "title": "Alma",
       "desc": "Alma 是 herdr 的完整图形界面——herdr 是编程 Agent 运行的地方。Claude Code、Codex 和 pi 照常在 herdr 面板里运行；Alma 把每一个都呈现为干净的对话，告诉你谁在等你，并让你在 macOS、Windows、Linux、iPhone 或 Android 上直接回复",
