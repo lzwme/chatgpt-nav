@@ -2684,6 +2684,13 @@
         "AI 绘图"
       ]
     },
+    "https://dshapp.ai/templates?lang=zh": {
+      "title": "DSH Explore",
+      "desc": "Beacon AI Labs 的互动作品库。可复制小游戏、3D 场景和 AI 应用原型的提示词，每个模板都附有检验方法。比如让 12 齿的小齿轮转一圈，检查 24 齿的大齿轮是否反向转了半圈。",
+      "type": [
+        "AI 提示词"
+      ]
+    },
     "https://easyclaw.com": {
       "title": "EasyClaw",
       "desc": "macOS 体验专项优化的个人 AI 助手，专注安装体验与原生界面一致性，适合追求简洁稳定的个人用户。",
